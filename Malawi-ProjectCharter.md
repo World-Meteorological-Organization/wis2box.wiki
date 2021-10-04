@@ -23,13 +23,12 @@ Developing a low barrier toolkit that can operate on low cost hardware provides 
 
 # Governance
 
-## Project managers
+## Project team
 
 - Enrico Fucile: project manager
 - Tom Kralidis: architect/lead developer
-
 - TT-WISMD: TBD
-- Wikimedia: TBD
+- WMO Secretariat: TBD
 
 ## Project board/sponsors
 
