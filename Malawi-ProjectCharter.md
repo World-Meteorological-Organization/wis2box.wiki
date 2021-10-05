@@ -37,12 +37,12 @@ Developing a low barrier toolkit that can operate on low cost hardware provides 
 
 # Project goal
 
-The goal of the project is to create an initial wis2node product for installation and operation by Malawi ((TODO: quality organization name).
+The goal of the project is to create an initial wis2node product for installation and operation by the Malawi Department of Climate Change and Meteorologial Services (DCCMS).
 
 # Clients and Benefits
 
 ## Clients
-Primary clients are Malawi (TODO: quality organization name).
+Primary client is the Malawi DCCMS.
 
 ## Benefits
 - low barrier publishing of real-time observations to WIS 2.0 architecture and mass market platforms
@@ -59,7 +59,7 @@ Primary clients are Malawi (TODO: quality organization name).
 - ET-Metadata/TT-WISMD: implementation
 - ET-IS/TT-Protocols: implementation/consultation
 - WMO Secretariat: implementation
-- Malawi (TODO: quality organization name)
+- Malawi Department of Climate Change and Meteorologial Services (DCCMS)
 
 # Assumptions and Constraints
 ## Assumptions
