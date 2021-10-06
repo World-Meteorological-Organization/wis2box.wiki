@@ -4,7 +4,7 @@
 
 * Documentation: https://wmo-im.github.io/wis2node
 * Discussions: https://github.com/wmo-im/wis2node/discussions
-
+* Slack chat (private): https://wmo-cop.slack.com (channel `wis2node-dev`)
 ## Live deployments
 
 - TBD
