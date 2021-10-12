@@ -3,6 +3,6 @@
 * [Discussions](https://github.com/wmo-im/wis2node/discussions)
 * [Release Management](ReleaseManagement)
 * Projects
-  * [Malawi](Malawi)
+  * [0.1.0](0.1.0)
 
 ![World Meteorological Organization](https://community.wmo.int/themes/wmo/logo.png)
