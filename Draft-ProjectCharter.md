@@ -37,15 +37,15 @@ Developing a low barrier toolkit that can operate on low cost hardware provides 
 
 # Project goal
 
-The goal of the project is to create an initial wis2node product for installation and operation by Small Islands Developing States (SIDS) (Pacific Islands).
+The goal of the project is to create an initial wis2node product for installation and operation by a Least Developed Country, initially the Malawi Department of Climate Change and Meteorological Services (DCCMS) and by Small Islands Developing States (SIDS).
 
 # Clients and Benefits
 
 ## Clients
-Primary client is the SIDS.
+Primary clients are the LDCs and SIDS. Potentially any WMO Member willing to implement WIS 2.0 using an open-source solution can be a client.
 
 ## Benefits
-- low barrier publishing of real-time observations to WIS 2.0 architecture and mass market platforms
+- low barrier publishing of real-time observations to WIS 2.0 architecture and mass-market platforms
 
 # Scope
 ## In
