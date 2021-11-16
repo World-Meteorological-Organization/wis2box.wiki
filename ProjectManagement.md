@@ -12,7 +12,7 @@ We attempt to employ an Agile/Scrum approach to managing requirements, features/
 - Each sprint is a [GitHub Milestone](https://github.com/wmo-im/wis2node/milestones)
 - Issues
   - User stories should be tagged with the `user story` label
-  - Epics should be tagged with the `epic` label# 
+  - Epics should be tagged with the `epic` label
 
 ## Scrum learning resources
 - [Introduction to Scrum](https://www.mountaingoatsoftware.com/presentations/an-introduction-to-scrum)
