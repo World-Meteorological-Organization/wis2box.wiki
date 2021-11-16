@@ -14,6 +14,9 @@ We attempt to employ an Agile/Scrum approach to managing requirements, features/
   - User stories should be tagged with the `user story` label
   - Epics should be tagged with the `epic` label
 
+## Meetings
+- Weekly team standup (Mondays at 13h UTC)
+
 ## Scrum learning resources
 - [Introduction to Scrum](https://www.mountaingoatsoftware.com/presentations/an-introduction-to-scrum)
 - [Scrum Primer](https://scrumprimer.org/scrumprimer20_small.pdf)
