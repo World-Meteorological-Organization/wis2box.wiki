@@ -13,7 +13,7 @@ The WIS 2.0 principles highlight and promote the value of standards, interoperab
 
 WIS 2.0 is being designed to have a low barrier to entry for data providers.  This will also result in enabling infrastructure and provide great benefit for less developed countries (LDCs).  There is a strong motivation to provide LDCs easy to use tools and sustainable workflow for data exchange to 1./ ease the burden of exchanging data 2./ continue to provide valuable weather/climate/water data in WIS 2.0 over time.
 
-There is a need, in alignment with the WIS 2.0 architecture, to set up a project with the aim to develop a “WIS 2.0 Node in a Box for the LDCs” to support the implementation of WIS 2.0 in LDCs.  The project will enable LDCs onboarding technology to integrate their existing and future data holdings and publish them to WIS 2.0 in a manner consistent with the architecture for plug and play capability, supporting discovery and access.
+There is a need, in alignment with the WIS 2.0 architecture, to set up a project with the aim to develop a “WIS 2.0 a Box for the LDCs” to support the implementation of WIS 2.0 in LDCs.  The project will enable LDCs onboarding technology to integrate their existing and future data holdings and publish them to WIS 2.0 in a manner consistent with the architecture for plug and play capability, supporting discovery and access.
 
 wis2node 0.1.0 will be built as a minimal viable product in support of continuous and reliable provision of hourly real-time data from automatic weather stations to GDPFS Centers in BUFR format through WIS 2.0 Message Queuing Protocols (MQP) and data/metadata APIs.
 
