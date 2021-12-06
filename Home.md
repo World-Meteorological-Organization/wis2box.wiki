@@ -12,6 +12,8 @@
 * Slack chat (private): https://wmo-cop.slack.com (channel `wis2node-dev`)
 * [Project management](ProjectManagement)
 
+## Presentations/Abstracts
+* [FOSS4G 2022 Abstract](AbstractFOSS4G2022]
 ## Hardware profiles
 * [Hardware](Hardware)
 ## Live deployments
