@@ -5,6 +5,7 @@
 * Documentation: https://wmo-im.github.io/wis2node
 * Discussions: https://github.com/wmo-im/wis2node/discussions
 * Repositories:
+  * https://github.com/wmo-im/wis2node
   * https://github.com/wmo-im/wis2node-ui
   * https://github.com/wmo-im/wis2node-api
   * https://github.com/wmo-im/csv2bufr
