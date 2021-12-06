@@ -12,6 +12,8 @@
 * Slack chat (private): https://wmo-cop.slack.com (channel `wis2node-dev`)
 * [Project management](ProjectManagement)
 
+## Hardware profiles
+* [Hardware](Hardware)
 ## Live deployments
 - TBD
 
