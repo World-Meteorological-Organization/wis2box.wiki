@@ -1,5 +1,10 @@
 # FOSS4G 2022 Presentation Submission
 
+## Event information
+- [website](https://2022.foss4g.org)
+- [call for general talks](https://2022.foss4g.org/cfp-general_session.php)
+  - **deadline: 28 February 2022**
+
 ## Proposal Title
 
 WIS 2.0 in a box: a free and open source platform for international weather, climate and water data discovery, access, and visualization
