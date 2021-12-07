@@ -25,5 +25,6 @@ This presentation will provide an overview of the project and current capabiliti
 - Enrico Fucile - World Meteorological Organization
 - Hassan Haddouch - World Meteorological Organization
 - Tom Kralidis - Meteorological Service of Canada
+- Patrick Mtingwi - Malawi Department of Climate Change and Meteorological Service
 - Peter Silva - Shared Services Canada
 - Ben Webb - Internet of Water
