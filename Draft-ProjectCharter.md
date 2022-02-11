@@ -1,8 +1,8 @@
-# wis2node project 0.1.0 Project Charter
+# wis2box project 0.1.0 Project Charter
 
 # Name
 
-wis2node project 0.1.0 Project Charter
+wis2box project 0.1.0 Project Charter
 
 # Description
 The WMO Information System (WIS) is a coordinated global infrastructure responsible for telecommunications and data management functions and is owned and operated by WMO Members.
@@ -15,7 +15,7 @@ WIS 2.0 is being designed to have a low barrier to entry for data providers.  Th
 
 There is a need, in alignment with the WIS 2.0 architecture, to set up a project with the aim to develop a “WIS 2.0 a Box for the LDCs” to support the implementation of WIS 2.0 in LDCs.  The project will enable LDCs onboarding technology to integrate their existing and future data holdings and publish them to WIS 2.0 in a manner consistent with the architecture for plug and play capability, supporting discovery and access.
 
-wis2node 0.1.0 will be built as a minimal viable product in support of continuous and reliable provision of hourly real-time data from automatic weather stations to GDPFS Centers in BUFR format through WIS 2.0 Message Queuing Protocols (MQP) and data/metadata APIs.
+wis2box 0.1.0 will be built as a minimal viable product in support of continuous and reliable provision of hourly real-time data from automatic weather stations to GDPFS Centers in BUFR format through WIS 2.0 Message Queuing Protocols (MQP) and data/metadata APIs.
 
 # Value proposition
 
@@ -37,7 +37,7 @@ Developing a low barrier toolkit that can operate on low cost hardware provides 
 
 # Project goal
 
-The goal of the project is to create an initial wis2node product for installation and operation by a Least Developed Country, initially the Malawi Department of Climate Change and Meteorological Services (DCCMS) and by Small Islands Developing States (SIDS).
+The goal of the project is to create an initial wis2box product for installation and operation by a Least Developed Country, initially the Malawi Department of Climate Change and Meteorological Services (DCCMS) and by Small Islands Developing States (SIDS).
 
 # Clients and Benefits
 
@@ -63,9 +63,9 @@ Primary clients are the LDCs and SIDS. Potentially any WMO Member willing to imp
 
 # Assumptions and Constraints
 ## Assumptions
-- existing data generation mechanisms exist at SIDS to feed publishing into wis2node
+- existing data generation mechanisms exist at SIDS to feed publishing into wis2box
 - transformation tooling exists to support the Data Transformer
-- all wis2node code and workflow is documented and reproducible
+- all wis2box code and workflow is documented and reproducible
 
 ## Constraints
 - resources
@@ -78,7 +78,7 @@ Primary clients are the LDCs and SIDS. Potentially any WMO Member willing to imp
 
 # Project Deliverables
 
-- wis2node 0.1.0 release
+- wis2box 0.1.0 release
 - Project control documents
   - Design documentation
   - Execution plan

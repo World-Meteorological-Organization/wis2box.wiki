@@ -9,7 +9,7 @@ We attempt to employ an Agile/Scrum approach to managing requirements, features/
 ## Workflow
 
 - Sprints are 2-3 weeks in length
-- Each sprint is a [GitHub Milestone](https://github.com/wmo-im/wis2node/milestones)
+- Each sprint is a [GitHub Milestone](https://github.com/wmo-im/wis2box/milestones)
 - Issues
   - User stories should be tagged with the `user story` label
   - Epics should be tagged with the `epic` label

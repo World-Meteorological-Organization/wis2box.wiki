@@ -1,15 +1,15 @@
-# Welcome to the wis2node wiki!
+# Welcome to the wis2box wiki!
 
 ## Resource pages
 
-* Documentation: https://wmo-im.github.io/wis2node
-* Discussions: https://github.com/wmo-im/wis2node/discussions
+* Documentation: https://wmo-im.github.io/wis2box
+* Discussions: https://github.com/wmo-im/wis2box/discussions
 * Repositories:
-  * https://github.com/wmo-im/wis2node
-  * https://github.com/wmo-im/wis2node-ui
-  * https://github.com/wmo-im/wis2node-api
+  * https://github.com/wmo-im/wis2box
+  * https://github.com/wmo-im/wis2box-ui
+  * https://github.com/wmo-im/wis2box-api
   * https://github.com/wmo-im/csv2bufr
-* Slack chat (private): https://wmo-cop.slack.com (channel `wis2node-dev`)
+* Slack chat (private): https://wmo-cop.slack.com (channel `wis2box-dev`)
 * [Project management](ProjectManagement)
 
 ## Presentations/Abstracts

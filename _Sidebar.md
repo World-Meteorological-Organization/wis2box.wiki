@@ -1,6 +1,6 @@
-* [Home](https://github.com/wmo-im/wis2node)
-* [Docs](https://wmo-im.github.io/wis2node)
-* [Discussions](https://github.com/wmo-im/wis2node/discussions)
+* [Home](https://github.com/wmo-im/wis2box)
+* [Docs](https://wmo-im.github.io/wis2box)
+* [Discussions](https://github.com/wmo-im/wis2box/discussions)
 * [Release Management](ReleaseManagement)
 * Projects
   * [0.1.0](0.1.0)
