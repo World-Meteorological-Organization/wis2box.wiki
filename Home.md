@@ -11,6 +11,7 @@
   * https://github.com/wmo-im/csv2bufr
 * Slack chat (private): https://wmo-cop.slack.com (channel `wis2box-dev`)
 * [Project management](ProjectManagement)
+* [Release management](ReleaseManagement)
 
 ## Presentations/Abstracts
 * [FOSS4G 2022 Abstract](AbstractFOSS4G2022)
