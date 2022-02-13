@@ -2,8 +2,9 @@
 
 ## Resource pages
 
-* Documentation: https://wmo-im.github.io/wis2box
-* Discussions: https://github.com/wmo-im/wis2box/discussions
+* [Documentation](https://wmo-im.github.io/wis2box)
+* [Discussions](https://github.com/wmo-im/wis2box/discussions)
+* [Meetings](Meetings)
 * Repositories:
   * https://github.com/wmo-im/wis2box
   * https://github.com/wmo-im/wis2box-ui
