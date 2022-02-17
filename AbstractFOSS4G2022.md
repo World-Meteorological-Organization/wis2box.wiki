@@ -7,7 +7,7 @@
 
 ## Proposal Title
 
-WIS 2.0 in a box: a free and open source platform for international weather, climate and water data discovery, access, and visualization
+Introducing wis2box: an open source and open standards platform for international weather, climate and water data discovery, access, and visualization
 
 ## Abstract
 
