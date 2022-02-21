@@ -3,7 +3,8 @@
 ## Event information
 - [website](https://2022.foss4g.org)
 - [call for general talks](https://2022.foss4g.org/cfp-general_session.php)
-  - **deadline: 28 February 2022**
+  - deadline: 28 February 2022
+- status: submitted 2022-02-21 (@tomkralidis)
 
 ## Proposal Title
 
