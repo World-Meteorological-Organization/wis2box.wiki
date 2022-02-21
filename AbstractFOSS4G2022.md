@@ -21,7 +21,7 @@ WIS 2.0 is being designed to have a low barrier to entry for data providers. Thi
 
 The WIS 2.0 in a box project enables LDCs free and open source onboarding technology to integrate their data holdings and publish them to WIS 2.0 in a manner consistent with the architecture for plug and play capability, supporting discovery, access and visualization.  
 
-This presentation will provide an overview of the project and current capabilities highlighting the use of numerous FOSS4G tools.
+This presentation will provide an overview of the project and current capabilities highlighting the use of numerous FOSS4G tools and PubSub driven implementation of OGC API standards.
 
 # Authors (in alphabetical order)
 
