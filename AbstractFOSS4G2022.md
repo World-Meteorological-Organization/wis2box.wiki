@@ -33,4 +33,4 @@ This presentation will provide an overview of the project and current capabiliti
 - Tom Kralidis - Meteorological Service of Canada
 - Patrick Mtingwi - Malawi Department of Climate Change and Meteorological Service
 - Peter Silva - Shared Services Canada
-- Ben Webb - Center for Geospatial Solutions, Lincoln Institute of Land Policy
+- Ben Webb - World Meteorological Organization
