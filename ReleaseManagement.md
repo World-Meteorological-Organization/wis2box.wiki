@@ -74,7 +74,7 @@ Version x.y.x (YYYY-MM-DD)
 
 All contributions are always welcome.
 
-The wix2box team
+The wis2box team
 https://wmo-im.github.io/wis2box
 ```
 
