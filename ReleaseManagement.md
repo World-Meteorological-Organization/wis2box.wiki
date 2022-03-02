@@ -72,7 +72,7 @@ Version x.y.x (YYYY-MM-DD)
 
 [Bulleted list of enhancements / bug fixes]
 
-All contributions are always welcome.
+All contributions are always welcome.  Feedback is welcome via GitHub [issues](https://github.com/wmo-im/wis2box/issues) or [discussions](https://github.com/wmo-im/wis2box/discussions).
 
 The wis2box team
 https://wmo-im.github.io/wis2box
