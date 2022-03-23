@@ -2,6 +2,7 @@
 
 ## Resource pages
 
+* [Project Roadmap](ProjectRoadmap)
 * [Documentation](https://wmo-im.github.io/wis2box)
 * [Discussions](https://github.com/wmo-im/wis2box/discussions)
 * [Meetings](Meetings)
