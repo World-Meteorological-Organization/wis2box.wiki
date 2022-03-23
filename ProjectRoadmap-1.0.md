@@ -1,6 +1,7 @@
 # Overview
 
-TODO
+wis2box 1.0 requires initial support and stability for WIS 2.0 architecture
+and critical workflows.
 
 # Critical path functionality
 
@@ -10,9 +11,9 @@ TODO
   - WAF cache
   - discovery metadata
   - API
-- Variation of datatypes
-  - observations (5-6 types)
+- Variety of data pipelines
+  - 5-6 observation data types
 - Publishing of data and discovery metadata
-- Access data they are interested in and republishing
-- Access control
+- Subscribing to and access WIS 2.0 data from Global Broker/Global Cache
+- Access control (dataset collection level)
 - Monitoring
