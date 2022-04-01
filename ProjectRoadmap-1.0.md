@@ -10,7 +10,10 @@ and critical workflows.
   - PubSub broker
   - WAF cache
   - discovery metadata
-  - API
+  - APIs
+    - discovery catalogue
+    - data access
+    - message replay
 - Variety of data pipelines
   - 5-6 observation data types
 - Publishing of data and discovery metadata
