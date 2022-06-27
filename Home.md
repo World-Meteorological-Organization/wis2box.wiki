@@ -11,6 +11,7 @@
   * https://github.com/wmo-im/wis2box-ui
   * https://github.com/wmo-im/wis2box-api
   * https://github.com/wmo-im/csv2bufr
+  * https://github.com/wmo-im/bufr2geojson
 * Slack chat (private): https://wmo-cop.slack.com (channel `wis2box-dev`)
 * [Project management](ProjectManagement)
 * [Release management](ReleaseManagement)
