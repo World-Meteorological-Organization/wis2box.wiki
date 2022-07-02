@@ -2,6 +2,17 @@ The following are step by step instructions on how to package a wis2box release.
 
 ## Building the Release Packages
 
+### Upstream packages
+
+| Package name | Release tag | Package indexes   | Notes  |
+|---|---|---|---|
+| csv2bufr  | x  |  PyPI | https://github.com/wmo-im/csv2bufr#releasing |
+| bufr2geojson  | x  |  | https://github.com/wmo-im/bufr2geojson#releasing |
+|  wis2box-api |  x |   | https://github.com/wmo-im/wis2box-api#releasing |
+|  wis2box-ui |  x |   |   https://github.com/wmo-im/wis2box-ui#releasing |
+
+* Remember the versions, which will be used later on in the release process.
+
 ### Source Code
 
 #### Step 1
@@ -51,7 +62,7 @@ git push --tags
 
 #### Step 5
 
-Update demo server
+Update demo server: TBD
 
 #### Step 6
 
@@ -75,7 +86,7 @@ Version x.y.x (YYYY-MM-DD)
 All contributions are always welcome.  Feedback is welcome via GitHub [issues](https://github.com/wmo-im/wis2box/issues) or [discussions](https://github.com/wmo-im/wis2box/discussions).
 
 The wis2box team
-https://wmo-im.github.io/wis2box
+https://docs.wis2box.wis.wmo.int
 ```
 
 - Tweet release
