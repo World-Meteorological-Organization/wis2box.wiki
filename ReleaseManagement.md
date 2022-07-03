@@ -36,7 +36,8 @@ Create a release tag against master:
 
 ```bash
 # in branch master
-git commit -m 'update release version x.y.z' wis2box/__init__.py requirements.txt Dockerfile docker/docker-compose.yml
+git commit -m 'pin dependencies' requirements.txt Dockerfile docker/docker-compose.yml
+git commit -m 'update release version x.y.z' wis2box/__init__.py
 git push origin main # or branch if releasing from a branch
 ```
 
