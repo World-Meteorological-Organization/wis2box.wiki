@@ -63,6 +63,15 @@ git push --tags
   * TODO: WMO to add
 * Update GitHub Container Registry
 
+```bash
+docker build -t wis2box:local .  # note SHA
+docker tag $SHA ghcr.io/wmo-im/wis2box:x.y.z
+docker image push ghcr.io/wmo-im/wis2box:0.2.0
+```
+
+
+
+
 #### Step 5
 
 Update demo server: TBD
