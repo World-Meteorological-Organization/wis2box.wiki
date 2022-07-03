@@ -4,12 +4,12 @@ The following are step by step instructions on how to package a wis2box release.
 
 ### Upstream packages
 
-| Package name | Release tag | Package indexes   | Notes  |
-|---|---|---|---|
-| csv2bufr  | x  |  [PyPI](https://pypi.org/project/csv2bufr) | https://github.com/wmo-im/csv2bufr#releasing |
-| bufr2geojson  | x  |  | https://github.com/wmo-im/bufr2geojson#releasing |
-|  wis2box-api |  x |   | https://github.com/wmo-im/wis2box-api#releasing |
-|  wis2box-ui |  x |   |   https://github.com/wmo-im/wis2box-ui#releasing |
+| Package name | Release tag | Package indexes |Container registries  | Notes  |
+|---|---|---|---|---|
+| csv2bufr  | x  | [PyPI](https://pypi.org/project/csv2bufr)| | https://github.com/wmo-im/csv2bufr#releasing |
+| bufr2geojson  | x  |  | ghcr.io |  https://github.com/wmo-im/bufr2geojson#releasing |
+|  wis2box-api |  x |   | ghcr.io| https://github.com/wmo-im/wis2box-api#releasing |
+|  wis2box-ui |  x |   |  ghcr.io|  https://github.com/wmo-im/wis2box-ui#releasing |
 
 * Remember the versions, which will be used later on in the release process.
 
