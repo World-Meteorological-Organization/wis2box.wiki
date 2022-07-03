@@ -76,36 +76,7 @@ docker image push ghcr.io/wmo-im/wis2box:0.2.0
 
 Update demo server: TBD
 
-#### Step 6
-
-- Post announcement to wis2box GitHub Discussions: 
-
-```
-The wis2box team announces the release of wis2box x.y.z.
-
-<release highlights>
-
-Downloads
----------
-
-Releases are available at https://github.com/wmo-im/wis2box/releases
-
-Version x.y.x (YYYY-MM-DD)
---------------------------
-
-[Bulleted list of enhancements / bug fixes]
-
-All contributions are always welcome.  Feedback is welcome via GitHub [issues](https://github.com/wmo-im/wis2box/issues) or [discussions](https://github.com/wmo-im/wis2box/discussions).
-
-The wis2box team
-https://docs.wis2box.wis.wmo.int
-```
-
-- Tweet release
-- TODO: other communication channels?
-
-
-### Step 7
+### Step 6
 
 Create a release on GitHub.
 
@@ -117,6 +88,12 @@ Create a release on GitHub.
   - major or minor releases: `wis2box x.y.z has been released. See the [release announcement](URL) for more information.`
     - `URL` should be a link to the announcement made on wis2box Discussions
   - patch/bugfix releases:  `wis2box x.y.z has been released.  This release is a maintenance/bugfix release.`
+
+#### Step 7
+
+- Post release announcement to wis2box GitHub Discussions: 
+- Tweet release
+- TODO: other communication channels?
 
 ### Step 8
 
