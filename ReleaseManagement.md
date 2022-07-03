@@ -30,11 +30,13 @@ wis2box follows the [Semantic Versioning Specification (SemVer)](https://semver.
 Create a release tag against master:
 
 - update desired branch with `x.y.z` in `wis2box/__init__.py`
+- pin versions of csv2bufr and bufr2geojson in `requirements.txt` and `Dockerfile`
+- pin versions of wis2box-api and wis2box-ui in `docker/docker-compose.yml`
 - commit the above updates:
 
 ```bash
 # in branch master
-git commit -m 'update release version x.y.z' wis2box/__init__.py
+git commit -m 'update release version x.y.z' wis2box/__init__.py requirements.txt Dockerfile docker/docker-compose.yml
 git push origin main # or branch if releasing from a branch
 ```
 
