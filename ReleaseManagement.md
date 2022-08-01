@@ -66,10 +66,8 @@ git push --tags
 ```bash
 docker build -t wis2box:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box:x.y.z
-docker image push ghcr.io/wmo-im/wis2box:0.2.0
+docker image push ghcr.io/wmo-im/wis2box:x.y.z
 ```
-
-
 
 
 #### Step 5
