@@ -97,4 +97,5 @@ Create a release on GitHub.
 
 ### Step 8
 
-Update version in master back to dev (x.y.dev0)
+- Update version in master back to dev (x.y.dev0)
+- unpin wis2box-api and wis2box-ui in `docker/docker-compose.yml` (switching to `:latest`)
