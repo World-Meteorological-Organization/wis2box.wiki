@@ -3,6 +3,7 @@
 Meeting notes:
  
 > Note: list order is date descending
+- [2022-08-09](Meeting-2022-08-09)
 - [2022-08-02](Meeting-2022-08-02)
 - [2022-07-25](Meeting-2022-07-25)
 - [2022-07-11](Meeting-2022-07-11)
