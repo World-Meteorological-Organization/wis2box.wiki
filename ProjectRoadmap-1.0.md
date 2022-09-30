@@ -16,6 +16,8 @@ and critical workflows.
     - message replay
 - Variety of data pipelines
   - 5-6 observation data types
+- Performant with large feeds of data
+- User guide
 - Publishing of data and discovery metadata
 - Subscribing to and access WIS 2.0 data from Global Broker/Global Cache
 - Access control (dataset collection level)
