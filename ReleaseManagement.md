@@ -33,7 +33,10 @@ wis2box follows the [Semantic Versioning Specification (SemVer)](https://semver.
 
 Create a release tag against master:
 
-- update desired branch with `x.y.z` in `wis2box/__init__.py`
+- update desired branch with `x.y.z` in
+  - `wis2box/__init__.py` (`__version__`)
+  - `docker/wis2box-auth/app.py` (`__version__`)
+  - `docker/mqtt_metrics_collector/mqtt_metrics_collector.py (`__version__`)
 - pin versions of csv2bufr and bufr2geojson in `requirements.txt` and `Dockerfile`
 - pin versions of wis2box-api and wis2box-ui in `docker/docker-compose.yml`
 - commit the above updates:
@@ -63,16 +66,45 @@ git push --tags
 
 #### Step 4
 
+Publish Docker packages
+
 * Update DockerHub
   * TODO: WMO to add
+
 * Update GitHub Container Registry
 
-```bash
+##### `ghcr.io/wmo-im/wis2box`
+```bash 
 docker build -t wis2box:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box:x.y.z
 docker image push ghcr.io/wmo-im/wis2box:x.y.z
 ```
 
+##### `ghcr.io/wmo-im/wis2box-auth`
+```bash
+vi docker/wis2box-auth/app.py  # update __version__
+docker images | grep wis2box-auth  # note SHA
+docker build -t wis2box-auth:local .  # note SHA
+docker tag $SHA ghcr.io/wmo-im/wis2box-auth:x.y.z
+docker image push ghcr.io/wmo-im/wis2box-auth:x.y.z
+```
+
+##### `ghcr.io/wmo-im/wis2box-broker`
+```bash 
+docker build -t wis2box-broker:local .  # note SHA
+docker tag $SHA ghcr.io/wmo-im/wis2box-broker:x.y.z
+docker image push ghcr.io/wmo-im/wis2box-broker:x.y.z
+```
+
+##### `ghcr.io/wmo-im/wis2box-mqtt-metrics-collector`
+```bash 
+vi docker/wis2box-mqtt-metrics-collector/mqtt-metrics-collector.py  # update __version__
+docker build -t wis2box-mqtt-metrics-collector:local .  # note SHA
+docker tag $SHA ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
+docker image push ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
+```
+
+* Ensure all packages continue to be publicly available at https://github.com/orgs/wmo-im/packages)
 
 #### Step 5
 
