@@ -111,9 +111,18 @@ docker image push ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
 Create release asset bundle (default configuration and docker-compose setup files)
 
 ```bash
+mkdir -p asset/docker
 vi docker/docker-compose.yml  # change all containers with local "build" context to their tagged and built equilateral on GHCR
 vi docker/docker-compose.monitoring.yml  # change all containers with local "build" context to their tagged and built equilateral on GHCR
+git commit -m 'pin locally referenced images to their built counterparts' docker/docker-compose.yml docker/docker-compose.monitoring.yml
+# copy required docker configs and env file bootstrap
+cp docker/docker-compose.monitoring.yml docker/docker-compose.override.yml docker/docker-compose.yml asset/docker
+cp config_examples/dev.env.example asset/dev.env
+cd asset
+zip wis2box-setup-x.y.z.zip dev.env  docker
 ```
+
+Keep the resulting `wis2box-setup-x.y.z.zip` for Step 6.
 
 #### Step 5
 
