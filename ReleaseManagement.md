@@ -122,8 +122,9 @@ vi docker/docker-compose.yml  # change all containers with local "build" context
 vi docker/docker-compose.monitoring.yml  # change all containers with local "build" context to their tagged and built equivalent on GHCR
 git commit -m 'pin locally referenced images to their built counterparts' docker/docker-compose.yml docker/docker-compose.monitoring.yml
 # copy required docker configs and env file bootstrap
-cp docker/docker-compose.monitoring.yml docker/docker-compose.override.yml docker/docker-compose.yml asset/docker
+cp docker/docker-compose.monitoring.yml docker/docker-compose.override.yml docker/docker-compose.yml docker/default.env asset/docker
 cp config_examples/dev.env.example asset/dev.env
+cp wis2box-ctl.py asset
 cd asset
 zip wis2box-setup-x.y.z.zip dev.env docker
 ```
