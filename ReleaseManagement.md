@@ -4,6 +4,10 @@ The following are step by step instructions on how to package a wis2box release.
 
 ### Upstream packages
 
+#### Step 1
+
+Ensure upstream packages are tagged/release as required.
+
 | Package name | Release tag | Package indexes |Container registries  | Notes  |
 |---|---|---|---|---|
 | csv2bufr  | x  | [PyPI](https://pypi.org/project/csv2bufr)| | https://github.com/wmo-im/csv2bufr#releasing |
