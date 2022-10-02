@@ -12,8 +12,8 @@ Ensure upstream packages are tagged/release as required.
 |---|---|---|---|---|
 | csv2bufr  | x  | [PyPI](https://pypi.org/project/csv2bufr)| | https://github.com/wmo-im/csv2bufr#releasing |
 | bufr2geojson  | x  |  | ghcr.io |  https://github.com/wmo-im/bufr2geojson#releasing |
-|  wis2box-api |  x |   | ghcr.io| https://github.com/wmo-im/wis2box-api#releasing |
-|  wis2box-ui |  x |   |  ghcr.io|  https://github.com/wmo-im/wis2box-ui#releasing |
+| wis2box-api |  x |  | ghcr.io| https://github.com/wmo-im/wis2box-api#releasing |
+| wis2box-ui |  x |  | ghcr.io|  https://github.com/wmo-im/wis2box-ui#releasing |
 
 * Remember the versions, which will be used later on in the release process.
 
@@ -105,6 +105,15 @@ docker image push ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
 ```
 
 * Ensure all packages continue to be publicly available at https://github.com/orgs/wmo-im/packages)
+
+#### Step 6
+
+Create release asset bundle (default configuration and docker-compose setup files)
+
+```bash
+vi docker/docker-compose.yml  # change all containers with local "build" context to their tagged and built equilateral on GHCR
+vi docker/docker-compose.monitoring.yml  # change all containers with local "build" context to their tagged and built equilateral on GHCR
+```
 
 #### Step 5
 
