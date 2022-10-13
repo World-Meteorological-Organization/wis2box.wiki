@@ -3,6 +3,7 @@
 Meeting notes:
  
 > Note: list order is date descending
+- [2022-10 (Sprint)](Sprint-2022-10)
 - [2022-10-10](Meeting-2022-10-10)
 - [2022-10-03](Meeting-2022-10-03)
 - [2022-09-26](Meeting-2022-09-26)
