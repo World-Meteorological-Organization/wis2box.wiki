@@ -9,6 +9,7 @@
 * Repositories:
   * https://github.com/wmo-im/wis2box
   * https://github.com/wmo-im/wis2box-ui
+  * https://github.com/wmo-im/wis2box-ui-admin
   * https://github.com/wmo-im/wis2box-api
   * https://github.com/wmo-im/csv2bufr
   * https://github.com/wmo-im/bufr2geojson
