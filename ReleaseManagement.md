@@ -126,13 +126,22 @@ vi docker/docker-compose.yml  # change all containers with local "build" context
 vi docker/docker-compose.monitoring.yml  # change all containers with local "build" context to their tagged and built equivalent on GHCR
 git commit -m 'pin locally referenced images to their built counterparts' docker/docker-compose.yml docker/docker-compose.monitoring.yml
 # copy required docker configs and env file bootstrap
-
 cp -rp docker asset/wis2box-x.y.z/docker
 cp docker/docker-compose.monitoring.yml docker/docker-compose.override.yml docker/docker-compose.yml docker/default.env asset/wis2box-x.y.z
 cp -rp examples/config/* asset/wis2box-x.y.z
 cp wis2box-ctl.py asset/wis2box-x.y.z
 cd asset
 vi wis2box-x.y.z/docker/docker.compose.override.yml  # set 80:80 for web-proxy ports
+# create README
+cat << EOF > README.txt
+wis2box setup
+=============
+
+Please see https://docs.wis2box.wis.wmo.int/en/latest/running/tldr.html for
+setting up wis2box from example configurations in this directory.
+EOF
+
+# create zipfile for upload to release.
 zip -r wis2box-setup-x.y.z.zip wis2box-x.y.z
 ```
 
