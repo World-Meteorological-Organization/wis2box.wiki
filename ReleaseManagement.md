@@ -36,7 +36,6 @@ Create a release tag against main:
 
 - update desired branch with `x.y.z` in
   - `wis2box/__init__.py` (`__version__`)
-  - `docker/wis2box-auth/app.py` (`__version__`)
   - `docker/mqtt_metrics_collector/mqtt_metrics_collector.py (`__version__`)
 - pin versions of csv2bufr and bufr2geojson in `requirements.txt` and `Dockerfile`
 - pin versions of wis2box-api and wis2box-ui in `docker/docker-compose.yml`
@@ -83,13 +82,17 @@ docker image push ghcr.io/wmo-im/wis2box:x.y.z
 
 ##### `ghcr.io/wmo-im/wis2box-auth`
 ```bash
-cd docker/wis2box-auth
-vi app.py  # update __version__
-docker images | grep wis2box-auth  # note SHA
+git clone https://github.com/wmo-im/wis2box-auth.git
+cd wis2box-auth
+vi wis2box_auth/__init__.py  # update __version__
+git commit -m 'update release version x.y.z'
+git push origin main
+git tag -a x.y.z -m 'tagging release version x.y.z'
+git push --tags
 docker build -t wis2box-auth:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box-auth:x.y.z
 docker image push ghcr.io/wmo-im/wis2box-auth:x.y.z
-cd ../..
+cd ..
 ```
 
 ##### `ghcr.io/wmo-im/wis2box-broker`
@@ -103,7 +106,7 @@ cd ../..
 
 ##### `ghcr.io/wmo-im/wis2box-mqtt-metrics-collector`
 ```bash 
-cd docker/wis2box-mqtt-metrics-collector
+cd docker/mqtt-metrics-collector
 vi mqtt-metrics-collector.py  # update __version__
 docker build -t wis2box-mqtt-metrics-collector:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
@@ -118,16 +121,18 @@ cd ../..
 Create release asset bundle (default configuration and docker-compose setup files)
 
 ```bash
-mkdir asset/wis2box-x.y.z
+mkdir -p asset/wis2box-x.y.z
 vi docker/docker-compose.yml  # change all containers with local "build" context to their tagged and built equilateral on GHCR
 vi docker/docker-compose.monitoring.yml  # change all containers with local "build" context to their tagged and built equivalent on GHCR
 git commit -m 'pin locally referenced images to their built counterparts' docker/docker-compose.yml docker/docker-compose.monitoring.yml
 # copy required docker configs and env file bootstrap
+
 cp -rp docker asset/wis2box-x.y.z/docker
 cp docker/docker-compose.monitoring.yml docker/docker-compose.override.yml docker/docker-compose.yml docker/default.env asset/wis2box-x.y.z
-cp config_examples/dev.env.example asset/wis2box-x.y.z dev.env
+cp -rp examples/config/* asset/wis2box-x.y.z
 cp wis2box-ctl.py asset/wis2box-x.y.z
 cd asset
+vi wis2box-x.y.z/docker/docker.compose.override.yml  # set 80:80 for web-proxy ports
 zip -r wis2box-setup-x.y.z.zip wis2box-x.y.z
 ```
 
@@ -165,13 +170,11 @@ Create a release on GitHub.
 
 - Update version in main back to dev (x.y.dev0)
  - `wisbox/__init__.py`
- - `docker/wis2box-auth/app.py`
  - `docker/mqtt-metrics-collector/mqtt-metrics-collector.py`
 - update docker compose setups
- - `docker/docker-compose.yml`  # change back wis2box-auth, mosquitto to their local 'build' setup
+ - `docker/docker-compose.yml`  # change back mosquitto to its local 'build' setup
  - `docker/docker-compose.yml`  # point to wis2box-api:latest and wis2box-ui:latest
  - `docker/docker-compose.monitoring.yml  # change back mqtt-metrics-collector to its local 'build' setup
 
 - `git commit -am 'back to dev'
 - `git push origin main`
-- unpin wis2box-api and wis2box-ui in `docker/docker-compose.yml` (switching to `:latest`)
