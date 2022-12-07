@@ -183,7 +183,7 @@ Create a release on GitHub.
 - update docker compose setups
  - `docker/docker-compose.yml`  # change back mosquitto to its local 'build' setup
  - `docker/docker-compose.yml`  # point to wis2box-api:latest and wis2box-ui:latest
- - `docker/docker-compose.monitoring.yml  # change back mqtt-metrics-collector to its local 'build' setup
+ - `docker/docker-compose.monitoring.yml`  # change back mqtt-metrics-collector to its local 'build' setup
 
-- `git commit -am 'back to dev'
+- `git commit -am 'back to dev'`
 - `git push origin main`
