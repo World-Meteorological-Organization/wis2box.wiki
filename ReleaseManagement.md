@@ -1,4 +1,4 @@
-The following are step by step instructions on how to package a wis2box release.
+The following are step-by-step instructions on how to package a wis2box release.
 
 ## Building the Release Packages
 
@@ -44,7 +44,7 @@ Create a release tag against main:
 ```bash
 # in branch main
 git commit -m 'pin dependencies' wis2box-management/requirements.txt wis2box-management/Dockerfile docker-compose.yml
-git commit -m 'update release version x.y.z' wis2box/__init__.py
+git commit -m 'update release version x.y.z' wis2box-management docker-compose.yml
 git push origin main # or branch if releasing from a branch
 ```
 
@@ -73,12 +73,12 @@ Publish Docker packages
 
 * Update GitHub Container Registry
 
-##### `ghcr.io/wmo-im/wis2box`
+##### `ghcr.io/wmo-im/wis2box-management`
 ```bash
 cd wis2box-management/
-docker build -t wis2box:local .  # note SHA
-docker tag $SHA ghcr.io/wmo-im/wis2box:x.y.z
-docker image push ghcr.io/wmo-im/wis2box:x.y.z
+docker build -t wis2box-management:local .  # note SHA
+docker tag $SHA ghcr.io/wmo-im/wis2box-management:x.y.z
+docker image push ghcr.io/wmo-im/wis2box-management:x.y.z
 ```
 
 ##### `ghcr.io/wmo-im/wis2box-auth`
@@ -98,21 +98,20 @@ cd ..
 
 ##### `ghcr.io/wmo-im/wis2box-broker`
 ```bash 
-cd docker/mosquitto
+cd mosquitto
 docker build -t wis2box-broker:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box-broker:x.y.z
 docker image push ghcr.io/wmo-im/wis2box-broker:x.y.z
-cd ../..
+cd ..
 ```
 
 ##### `ghcr.io/wmo-im/wis2box-mqtt-metrics-collector`
 ```bash 
-cd docker/mqtt-metrics-collector
-vi mqtt-metrics-collector.py  # update __version__
+cd mqtt-metrics-collector
 docker build -t wis2box-mqtt-metrics-collector:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
 docker image push ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
-cd ../..
+cd ..
 ```
 
 * Ensure all packages continue to be publicly available at https://github.com/orgs/wmo-im/packages)
@@ -123,16 +122,15 @@ Create release asset bundle (default configuration and docker-compose setup file
 
 ```bash
 mkdir -p asset/wis2box-x.y.z
-vi docker/docker-compose.yml  # change all containers with local "build" context to their tagged and built equilateral on GHCR
-vi docker/docker-compose.monitoring.yml  # change all containers with local "build" context to their tagged and built equivalent on GHCR
-git commit -m 'pin locally referenced images to their built counterparts' docker/docker-compose.yml docker/docker-compose.monitoring.yml
+vi docker-compose.yml  # change all containers with local "build" context to their tagged and built equivalent on GHCR
+vi docker-compose.monitoring.yml  # change all containers with local "build" context to their tagged and built equivalent on GHCR
+git commit -m 'pin locally referenced images to their built counterparts' docker-compose.yml docker-compose.monitoring.yml
 # copy required docker configs and env file bootstrap
-cp -rp docker asset/wis2box-x.y.z/docker
-cp docker/docker-compose.monitoring.yml docker/docker-compose.override.yml docker/docker-compose.yml docker/default.env asset/wis2box-x.y.z
+cp docker-compose.monitoring.yml docker-compose.override.yml docker-compose.yml default.env asset/wis2box-x.y.z
 cp -rp examples/config/* asset/wis2box-x.y.z
 cp wis2box-ctl.py asset/wis2box-x.y.z
 cd asset
-vi wis2box-x.y.z/docker/docker.compose.override.yml  # set 80:80 for web-proxy ports
+vi wis2box-x.y.z/docker.compose.override.yml  # set web-proxy.ports to 80:80
 # create README
 cat << EOF > README.txt
 wis2box setup
