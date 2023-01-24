@@ -137,8 +137,7 @@ cat << EOF > README.txt
 wis2box setup
 =============
 
-Please see https://docs.wis2box.wis.wmo.int/en/latest/reference/running/tldr.html for
-setting up wis2box from example configurations in this directory.
+Please see https://docs.wis2box.wis.wmo.int/en/latest/user/setup.html for setting up wis2box from example configurations in this directory.
 EOF
 
 # create zipfile for upload to release.
