@@ -127,7 +127,7 @@ vi docker-compose.monitoring.yml  # change all containers with local "build" con
 git commit -m 'pin locally referenced images to their built counterparts' docker-compose.yml docker-compose.monitoring.yml
 # copy required docker configs and env file bootstrap
 cp docker-compose.monitoring.yml docker-compose.override.yml docker-compose.yml default.env asset/wis2box-x.y.z
-cp -rp nginx prometheus asset/wis2box-x.y.z
+cp -rp nginx prometheus loki grafana asset/wis2box-x.y.z
 cp -rp examples asset/wis2box-x.y.z
 mv asset/wis2box-x.y.z/examples/config/synop-bufr-mappings.yml asset/wis2box-x.y.z/examples/config/synop-csv-mappings.yml asset/wis2box-x.y.z/examples/config/station_list.csv asset/wis2box-x.y.z
 cp wis2box-ctl.py asset/wis2box-x.y.z
