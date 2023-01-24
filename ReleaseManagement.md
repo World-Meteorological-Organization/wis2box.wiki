@@ -11,12 +11,13 @@ Ensure upstream packages are tagged/release as required.
 | Package name | Release tag | Package indexes |Container registries  | Notes  |
 |---|---|---|---|---|
 | csv2bufr  | x  | [PyPI](https://pypi.org/project/csv2bufr)| | https://github.com/wmo-im/csv2bufr#releasing |
-| bufr2geojson  | x  |  | |  https://github.com/wmo-im/bufr2geojson#releasing |
+| bufr2geojson  | x  | | |  https://github.com/wmo-im/bufr2geojson#releasing |
+| pymetdecoder | x | | | https://github.com/wmo-im/pymetdecoder
 | pywis-pubsub  | x  | [PyPI](https://pypi.org/project/pywis-pubsub)| | https://github.com/wmo-im/pywis-pubsub#releasing |
 | wis2box-api |  x |  | ghcr.io| https://github.com/wmo-im/wis2box-api#releasing |
 | wis2box-ui |  x |  | ghcr.io|  https://github.com/wmo-im/wis2box-ui#releasing |
 
-* Remember the versions, which will be used later on in the release process.
+* Remember the versions, which will be used later on in the release process
 
 ### Source Code
 
@@ -35,15 +36,14 @@ wis2box follows the [Semantic Versioning Specification (SemVer)](https://semver.
 Create a release tag against main:
 
 - update desired branch with `x.y.z` in
-  - `wis2box/__init__.py` (`__version__`)
-  - `docker/mqtt_metrics_collector/mqtt_metrics_collector.py (`__version__`)
-- pin versions of csv2bufr and bufr2geojson in `requirements.txt` and `Dockerfile`
-- pin versions of wis2box-api and wis2box-ui in `docker/docker-compose.yml`
+  - `wis2box-management/wis2box/__init__.py` (`__version__`)
+- pin versions of csv2bufr and/or bufr2geojson in `requirements.txt` and `Dockerfile`
+- pin versions of wis2box-api and wis2box-ui in `docker-compose.yml`
 - commit the above updates:
 
 ```bash
 # in branch main
-git commit -m 'pin dependencies' requirements.txt Dockerfile docker/docker-compose.yml
+git commit -m 'pin dependencies' wis2box-management/requirements.txt wis2box-management/Dockerfile docker-compose.yml
 git commit -m 'update release version x.y.z' wis2box/__init__.py
 git push origin main # or branch if releasing from a branch
 ```
@@ -74,7 +74,8 @@ Publish Docker packages
 * Update GitHub Container Registry
 
 ##### `ghcr.io/wmo-im/wis2box`
-```bash 
+```bash
+cd wis2box-management/
 docker build -t wis2box:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box:x.y.z
 docker image push ghcr.io/wmo-im/wis2box:x.y.z
