@@ -38,15 +38,14 @@ Create a release tag against main:
 
 - update desired branch with `x.y.z` in
   - `wis2box-management/wis2box/__init__.py` (`__version__`)
-- pin versions of csv2bufr and/or bufr2geojson in `requirements.txt` and `Dockerfile`
-- pin versions of wis2box-api and wis2box-ui in `docker-compose.yml`
+- pin versions of csv2bufr, bufr2geojson and synop2bufr in `wis2box-management/Dockerfile`
 - commit the above updates:
 
 ```bash
 # in branch main
-git commit -m 'pin dependencies' wis2box-management/requirements.txt wis2box-management/Dockerfile docker-compose.yml
-git commit -m 'update release version x.y.z' wis2box-management docker-compose.yml
-git push origin main # or branch if releasing from a branch
+git commit -m 'pin dependencies' wis2box-management/Dockerfile
+git commit -m 'update release version x.y.z' wis2box-management/wis2box/__init__.py
+git push origin main  # or branch if releasing from a branch
 ```
 
 Release tags are in the format `x.y.z`
