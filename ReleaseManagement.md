@@ -98,7 +98,7 @@ cd ..
 
 ##### `ghcr.io/wmo-im/wis2box-broker`
 ```bash 
-cd mosquitto
+cd wis2box-broker
 docker build -t wis2box-broker:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box-broker:x.y.z
 docker image push ghcr.io/wmo-im/wis2box-broker:x.y.z
@@ -107,7 +107,7 @@ cd ..
 
 ##### `ghcr.io/wmo-im/wis2box-mqtt-metrics-collector`
 ```bash 
-cd mqtt-metrics-collector
+cd wis2box-mqtt-metrics-collector
 docker build -t wis2box-mqtt-metrics-collector:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
 docker image push ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
