@@ -134,7 +134,7 @@ cp wis2box-ctl.py asset/wis2box-x.y.z
 git checkout docker-compose.yml docker-compose.monitoring.yml
 cd asset
 # create README
-cat << EOF > README.txt
+cat << EOF > wis2box-x.y.z/README.txt
 wis2box setup
 =============
 
