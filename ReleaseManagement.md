@@ -147,35 +147,35 @@ zip -r wis2box-setup-x.y.z.zip wis2box-x.y.z
 
 Keep the resulting `wis2box-setup-x.y.z.zip` for Step 6.
 
-#### Step 5
+#### Step 7
 
 Update demo server: TBD
 
-### Step 6
+### Step 8
 
 Create a release on GitHub.
 
 - Go to https://github.com/wmo-im/wis2box/releases
 - Click 'Draft a new release'
 - Under 'Tag Version' add the relevant release tag (x.y.z)
-- Release title should be `wis2box x.y.z`
+- Release title should be `x.y.z`
 - Release description should be:
   - major or minor releases: `wis2box x.y.z has been released. See the [release announcement](URL) for more information.`
     - `URL` should be a link to the announcement made on wis2box Discussions
   - patch/bugfix releases:  `wis2box x.y.z has been released.  This release is a maintenance/bugfix release.`
-- upload `wis2box-setup-x.y.z.zip` (from Step 5) as part of the release announcement
+- upload `wis2box-setup-x.y.z.zip` (from Step 6) as part of the release announcement
 - Ensure 'Create a discussion for this release' is checked to also publish to GitHub Discussions
 - Click 'Publish release'
 - Go to https://github.com/wmo-im/wis2box/discussions
 - Rename the release from 'x.y.z' to 'wis2box x.y.z released'
 
-#### Step 7
+#### Step 9
 
-- Post release announcement to wis2box GitHub Discussions: 
+- Post release announcement to wis2box GitHub Discussions
 - Tweet release
 - TODO: other communication channels?
 
-### Step 8
+### Step 10
 
 - Update version in main back to dev (x.y.dev0)
  - `wis2box-management/wisbox/__init__.py`
