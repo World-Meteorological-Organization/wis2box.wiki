@@ -38,6 +38,7 @@ Create a release tag against main:
 
 - update desired branch with `x.y.z` in
   - `wis2box-management/wis2box/__init__.py` (`__version__`)
+  - `docs/source/user/setup.rst`
 - pin versions of csv2bufr, bufr2geojson and synop2bufr in `wis2box-management/Dockerfile`
 - commit the above updates:
 
