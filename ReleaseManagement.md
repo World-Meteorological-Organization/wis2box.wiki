@@ -126,7 +126,7 @@ mkdir -p asset/wis2box-x.y.z
 vi docker-compose.yml  # change all containers with to their tagged and built equivalent on GHCR
 vi docker-compose.monitoring.yml  # change all containers to their tagged and built equivalent on GHCR
 # copy required docker configs and env file bootstrap
-cp docker-compose.monitoring.yml docker-compose.wis2box-ftp.yml docker-compose.data-subscriber.yml docker-compose.override.yml docker-compose.yml default.env asset/wis2box-x.y.z
+cp docker-compose.monitoring.yml docker-compose.wis2box-ftp.yml docker-compose.data-subscriber.yml docker-compose.override.yml docker-compose.ssl.yml docker-compose.yml default.env asset/wis2box-x.y.z
 cp -rp nginx prometheus loki grafana asset/wis2box-x.y.z
 cp -rp examples asset/wis2box-x.y.z
 mv asset/wis2box-x.y.z/examples/config/synop-bufr-mappings.yml asset/wis2box-x.y.z/examples/config/synop-bin-mappings.yml asset/wis2box-x.y.z/examples/config/synop-synop-mappings.yml asset/wis2box-x.y.z/examples/config/synop-csv-mappings.yml asset/wis2box-x.y.z/examples/config/station_list.csv asset/wis2box-x.y.z
