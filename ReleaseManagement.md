@@ -77,7 +77,7 @@ Publish Docker packages
 ##### `ghcr.io/wmo-im/wis2box-management`
 ```bash
 cd wis2box-management/
-docker build -t wis2box-management:local .  # note SHA
+docker build --no-cache -t wis2box-management:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box-management:x.y.z
 docker image push ghcr.io/wmo-im/wis2box-management:x.y.z
 ```
@@ -91,7 +91,7 @@ git commit -m 'update release version x.y.z'
 git push origin main
 git tag -a x.y.z -m 'tagging release version x.y.z'
 git push --tags
-docker build -t wis2box-auth:local .  # note SHA
+docker build --no-cache -t wis2box-auth:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box-auth:x.y.z
 docker image push ghcr.io/wmo-im/wis2box-auth:x.y.z
 cd ..
@@ -100,7 +100,7 @@ cd ..
 ##### `ghcr.io/wmo-im/wis2box-broker`
 ```bash 
 cd wis2box-broker
-docker build -t wis2box-broker:local .  # note SHA
+docker build --no-cache -t wis2box-broker:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box-broker:x.y.z
 docker image push ghcr.io/wmo-im/wis2box-broker:x.y.z
 cd ..
@@ -109,7 +109,7 @@ cd ..
 ##### `ghcr.io/wmo-im/wis2box-mqtt-metrics-collector`
 ```bash 
 cd wis2box-mqtt-metrics-collector
-docker build -t wis2box-mqtt-metrics-collector:local .  # note SHA
+docker build --no-cache -t wis2box-mqtt-metrics-collector:local .  # note SHA
 docker tag $SHA ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
 docker image push ghcr.io/wmo-im/wis2box-mqtt-metrics-collector:x.y.z
 cd ..
