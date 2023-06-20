@@ -129,7 +129,6 @@ vi docker-compose.monitoring.yml  # change all containers to their tagged and bu
 cp docker-compose.monitoring.yml docker-compose.wis2box-ftp.yml docker-compose.data-subscriber.yml docker-compose.override.yml docker-compose.ssl.yml docker-compose.yml default.env asset/wis2box-x.y.z
 cp -rp nginx prometheus loki grafana asset/wis2box-x.y.z
 cp -rp examples asset/wis2box-x.y.z
-mv asset/wis2box-x.y.z/examples/config/synop-bufr-mappings.yml asset/wis2box-x.y.z/examples/config/synop-bin-mappings.yml asset/wis2box-x.y.z/examples/config/synop-synop-mappings.yml asset/wis2box-x.y.z/examples/config/synop-csv-mappings.yml asset/wis2box-x.y.z/examples/config/station_list.csv asset/wis2box-x.y.z
 cp wis2box-ctl.py asset/wis2box-x.y.z
 # discard local changes
 git checkout docker-compose.yml docker-compose.monitoring.yml
