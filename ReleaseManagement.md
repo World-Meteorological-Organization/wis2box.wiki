@@ -171,11 +171,17 @@ Create a release on GitHub.
 
 #### Step 9
 
+- Update default version in documentation/Read the Docs
+  - Update https://readthedocs.org/dashboard/wis2box/advanced/ so that "Default version" points to the the release
+  - Click "Save"
+
+#### Step 10
+
 - Post release announcement to wis2box GitHub Discussions
 - Tweet release
 - TODO: other communication channels?
 
-### Step 10
+### Step 11
 
 - Update version in main back to dev (x.y.dev0)
  - `wis2box-management/wisbox/__init__.py`
