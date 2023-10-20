@@ -23,3 +23,4 @@ and critical workflows.
 - Subscribing to and access WIS 2.0 data from Global Broker/Global Cache
 - Access control (dataset collection level)
 - Monitoring
+- Optional data management component
