@@ -18,7 +18,7 @@ and critical workflows.
   - [ ] 5-6 observation data types
 - [ ] Performant with large feeds of data
 - [ ] Archive data management (optional)
-- [ ] User guide
+- [ ] Documentation (user guide, reference)
 - [ ] User interfaces
   - [ ] Station metadata management
   - [ ] Discovery metadata management
