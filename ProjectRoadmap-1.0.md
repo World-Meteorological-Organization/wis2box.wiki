@@ -6,14 +6,16 @@ and critical workflows.
 # Critical path functionality
 
 - [ ] Alignment with WIS 2.0 architecture / services
-  - [ ] topic hierarchy
-  - [ ] PubSub broker
-  - [ ] WAF cache
-  - [ ] discovery metadata
-  - [ ] APIs
-    - [ ] discovery catalogue
-    - [ ] data access
-    - [ ] message replay
+  - [ ] MQTT broker
+  - [ ] HTTP accessible data and metadata access
+  - [ ] Standards implementation
+    - [ ] WTH
+    - [ ] WNM
+    - [ ] WCMP2
+- [ ] OGC APIs
+  - [ ] data
+  - [ ] metadata
+  - [ ] notifications
 - [ ] Variety of data pipelines
   - [ ] 5-6 observation data types
 - [ ] Performant with large feeds of data
