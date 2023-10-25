@@ -5,22 +5,25 @@ and critical workflows.
 
 # Critical path functionality
 
-- Alignment with WIS 2.0 architecture / services
-  - topic hierarchy
-  - PubSub broker
-  - WAF cache
-  - discovery metadata
-  - APIs
-    - discovery catalogue
-    - data access
-    - message replay
-- Variety of data pipelines
-  - 5-6 observation data types
-- Performant with large feeds of data
-- User guide
-- Discovery metadata curation/UI
-- Publishing of data and discovery metadata
-- Subscribing to and access WIS 2.0 data from Global Broker/Global Cache
-- Access control (dataset collection level)
-- Monitoring
-- Optional data management component
+- [ ] Alignment with WIS 2.0 architecture / services
+  - [ ] topic hierarchy
+  - [ ] PubSub broker
+  - [ ] WAF cache
+  - [ ] discovery metadata
+  - [ ] APIs
+    - [ ] discovery catalogue
+    - [ ] data access
+    - [ ] message replay
+- [ ] Variety of data pipelines
+  - [ ] 5-6 observation data types
+- [ ] Performant with large feeds of data
+- [ ] Archive data management (optional)
+- [ ] User guide
+- [ ] User interfaces
+  - [ ] Station metadata management
+  - [ ] Discovery metadata management
+- [ ] Discovery metadata curation/UI
+- [ ] Publishing of data and discovery metadata
+- [ ] Subscribing to and access WIS 2.0 data from Global Broker/Global Cache
+- [ ] Access control (dataset collection level)
+- [ ] Monitoring
