@@ -13,10 +13,11 @@ and critical workflows.
     - [ ] WNM
     - [ ] WCMP2
 - [ ] User interfaces
-  - [ ] Station metadata management
+  - [ ] Station metadata management (publication + climate)
   - [ ] Discovery metadata management
-- [ ] Archive data management (optional)
+- [ ] Climate data management (optional)
   - [ ] data entry
+  - [ ] ...
 - [ ] OGC APIs
   - [ ] data
   - [ ] metadata
