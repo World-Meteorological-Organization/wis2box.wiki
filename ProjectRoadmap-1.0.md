@@ -17,8 +17,9 @@ and critical workflows.
   - [ ] Discovery metadata management
 - [ ] data entry (TBD re: workflow)
 - [ ] Climate data management (optional)
-  - [ ] data entry
-  - [ ] ...
+  - [ ] Data entry
+  - [ ] User interfaces
+  - [ ] Persistence / archive
 - [ ] OGC APIs
   - [ ] data
   - [ ] metadata
@@ -26,6 +27,6 @@ and critical workflows.
 - [ ] Variety of data pipelines
   - [ ] 5-6 observation data types
 - [ ] Documentation (user guide, reference)
-- [ ] Subscribing to and access WIS 2.0 data from Global Broker/Global Cache (?)
+- [ ] Subscribing to and access/download WIS 2.0 data from Global Broker/Global Cache (?)
 - [ ] Access control
 - [ ] Monitoring
