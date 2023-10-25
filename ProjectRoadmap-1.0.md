@@ -15,6 +15,7 @@ and critical workflows.
 - [ ] User interfaces
   - [ ] Station metadata management (publication + climate)
   - [ ] Discovery metadata management
+- [ ] data entry (TBD re: workflow)
 - [ ] Climate data management (optional)
   - [ ] data entry
   - [ ] ...
