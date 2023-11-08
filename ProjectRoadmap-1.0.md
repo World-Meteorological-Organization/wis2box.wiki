@@ -39,6 +39,7 @@ and critical workflows.
   - [ ] BUOY (BUFR to BUFR) (+API)
   - [ ] SHIP (BUFR to BUFR) (+API)
   - [ ] SNOW (BUFR to BUFR, csv to BUFR) in collaboration with Synoptic
+  - [ ] wind profiler (BUFR to BUFR) (involve Singapore and Eumetnet)
 - [ ] Documentation (user guide, reference)
 - [ ] Data acquisition and processing (not a WIS2 node function, need to be available as an optional component and as an independent application)
   - [ ] Subscribing to and access/download WIS 2.0 data from Global Broker/Global Cache
