@@ -13,8 +13,8 @@ and critical workflows.
     - [ ] WNM
     - [ ] WCMP2
 - [ ] User interfaces
-  - [ ] Station metadata management (publication + climate)
-  - [ ] Discovery metadata management
+  - [ ] Station metadata management (publication + climate) 
+  - [ ] Discovery metadata management (in collaboration with Synoptic)
   - [ ] Monitoring
   - [ ] manual data entry (TBD re: workflow)
 - [ ] Climate data management (optional installation) [wis2box data management roadmap](https://github.com/wmo-im/wis2box-dm/wiki/Roadmap) 
