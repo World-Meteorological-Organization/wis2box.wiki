@@ -43,3 +43,4 @@ and critical workflows.
 - [ ] Subscribing to and access/download WIS 2.0 data from Global Broker/Global Cache
 - [ ] Access control
 - [ ] Monitoring
+- [ ] Kubernetes implementation
