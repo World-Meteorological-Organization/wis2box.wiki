@@ -33,7 +33,6 @@ and critical workflows.
   - [ ] NetCDF Operational Weather Radar 
   - [ ] NetCDF/BUFR UAS (BUFR to BUFR, BUFR to NetCDF) in collaboration with ECMWF for NetCDF to BUFR converter
   - [ ] WaterML 2.0 in collaboration with Lincoln Institute (WaterML to WaterML, csv to WaterML) (+API) (+UI)
-  - [ ] TC tracks (BUFR to BUFR) (+API) (?UI)
   - [ ] Synop (synop to BUFR, csv to BUFR, BUFR to BUFR) (+API) (+UI) (+manual data entry)
   - [ ] DAYCLI (csv to BUFR, JSON to BUFR) (+API) 
   - [ ] TEMP (LAND fixed and mobile, SHIP) (BUFR to BUFR) (+API)
@@ -41,7 +40,9 @@ and critical workflows.
   - [ ] SHIP (BUFR to BUFR) (+API)
   - [ ] SNOW (BUFR to BUFR, csv to BUFR) in collaboration with Synoptic
 - [ ] Documentation (user guide, reference)
-- [ ] Subscribing to and access/download WIS 2.0 data from Global Broker/Global Cache
+- [ ] Data acquisition and processing (not a WIS2 node function, need to be available as an optional component and as an independent application)
+  - [ ] Subscribing to and access/download WIS 2.0 data from Global Broker/Global Cache
+  - [ ] data conversion and publication through API (GDAL support for BUFR)
 - [ ] Access control
 - [ ] Monitoring
 - [ ] Kubernetes implementation
