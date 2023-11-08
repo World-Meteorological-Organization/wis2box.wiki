@@ -27,19 +27,18 @@ and critical workflows.
   - [ ] metadata
   - [ ] notifications
 - [ ] Variety of data pipelines
-  - [ ] 5-6 observation data types
-    - [ ] ARGO in collaboration with OceanOps
-    - [ ] GRIB data in collaboration with (NOAA?)
-    - [ ] NetCDF Saildrone/gliders
-    - [ ] NetCDF Operational Weather Radar 
-    - [ ] WaterML 2.0 in collaboration with Lincoln Institute (WaterML to WaterML, csv to WaterML) (+API) (+UI)
-    - [ ] TC tracks (BUFR to BUFR) (+API) (?UI)
-    - [ ] Synop (synop to BUFR, csv to BUFR, BUFR to BUFR) (+API) (+UI) (+manual data entry)
-    - [ ] DAYCLI (csv to BUFR, JSON to BUFR) (+API) 
-    - [ ] TEMP (LAND fixed and mobile, SHIP) (BUFR to BUFR) (+API)
-    - [ ] BUOY (BUFR to BUFR) (+API)
-    - [ ] SHIP (BUFR to BUFR) (+API)
-    - [ ] SNOW (BUFR to BUFR, csv to BUFR) in collaboration with Synoptic
+  - [ ] ARGO in collaboration with OceanOps
+  - [ ] GRIB data in collaboration with (NOAA?)
+  - [ ] NetCDF Saildrone/gliders
+  - [ ] NetCDF Operational Weather Radar 
+  - [ ] WaterML 2.0 in collaboration with Lincoln Institute (WaterML to WaterML, csv to WaterML) (+API) (+UI)
+  - [ ] TC tracks (BUFR to BUFR) (+API) (?UI)
+  - [ ] Synop (synop to BUFR, csv to BUFR, BUFR to BUFR) (+API) (+UI) (+manual data entry)
+  - [ ] DAYCLI (csv to BUFR, JSON to BUFR) (+API) 
+  - [ ] TEMP (LAND fixed and mobile, SHIP) (BUFR to BUFR) (+API)
+  - [ ] BUOY (BUFR to BUFR) (+API)
+  - [ ] SHIP (BUFR to BUFR) (+API)
+  - [ ] SNOW (BUFR to BUFR, csv to BUFR) in collaboration with Synoptic
 - [ ] Documentation (user guide, reference)
 - [ ] Subscribing to and access/download WIS 2.0 data from Global Broker/Global Cache
 - [ ] Access control
