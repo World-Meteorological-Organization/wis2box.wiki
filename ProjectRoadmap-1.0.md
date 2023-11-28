@@ -27,19 +27,23 @@ and critical workflows.
   - [ ] metadata
   - [ ] notifications
 - [ ] Variety of data pipelines
+  - [ ] Generic passthrough (P1)
+    - no API preparation
+  - [ ] NetCDF generic pipeline (via cf-checker) (P1)
+  - [ ] OASIS CAP XML (P1)
+  - [ ] Synop (synop to BUFR, CSV to BUFR, BUFR to BUFR) (+API) (+UI) (+manual data entry) (P1)
+  - [ ] DAYCLI (csv to BUFR, JSON to BUFR) (+API)
+  - [ ] TEMP (LAND fixed and mobile, SHIP) (BUFR to BUFR) (+API) (P1)
+  - [ ] BUOY (BUFR to BUFR) (+API) (P1)
+  - [ ] SHIP (BUFR to BUFR) (+API) (P1)
+  - [ ] SNOW (BUFR to BUFR, csv to BUFR) in collaboration with Synoptic (P1)
+  - [ ] wind profiler (BUFR to BUFR) (involve Singapore and Eumetnet) (P1)
+  - [ ] GRIB data in collaboration with (CMA)
   - [ ] ARGO in collaboration with OceanOps
-  - [ ] GRIB data in collaboration with (NOAA?)
   - [ ] NetCDF Saildrone/gliders
-  - [ ] NetCDF Operational Weather Radar 
+  - [ ] NetCDF Operational Weather Radar
   - [ ] NetCDF/BUFR UAS (BUFR to BUFR, BUFR to NetCDF) in collaboration with ECMWF for NetCDF to BUFR converter
   - [ ] WaterML 2.0 in collaboration with Lincoln Institute (WaterML to WaterML, csv to WaterML) (+API) (+UI)
-  - [ ] Synop (synop to BUFR, csv to BUFR, BUFR to BUFR) (+API) (+UI) (+manual data entry)
-  - [ ] DAYCLI (csv to BUFR, JSON to BUFR) (+API) 
-  - [ ] TEMP (LAND fixed and mobile, SHIP) (BUFR to BUFR) (+API)
-  - [ ] BUOY (BUFR to BUFR) (+API)
-  - [ ] SHIP (BUFR to BUFR) (+API)
-  - [ ] SNOW (BUFR to BUFR, csv to BUFR) in collaboration with Synoptic
-  - [ ] wind profiler (BUFR to BUFR) (involve Singapore and Eumetnet)
 - [ ] Documentation (user guide, reference)
 - [ ] Data acquisition and processing (not a WIS2 node function, need to be available as an optional component and as an independent application)
   - [ ] Subscribing to and access/download WIS 2.0 data from Global Broker/Global Cache
