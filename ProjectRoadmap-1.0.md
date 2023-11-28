@@ -12,12 +12,14 @@ and critical workflows.
     - [ ] WTH
     - [ ] WNM
     - [ ] WCMP2
+- Dataset driven configuration
+  - removal of data mappings in lieu of discovery metadata internal config
 - [ ] User interfaces
   - [ ] Station metadata management (publication + climate) 
   - [ ] Discovery metadata management (in collaboration with Synoptic)
   - [ ] Monitoring
   - [ ] manual data entry (TBD re: workflow)
-- [ ] Climate data management (optional installation) [wis2box data management roadmap](https://github.com/wmo-im/wis2box-dm/wiki/Roadmap) 
+- ~[ ] Climate data management (optional installation) [wis2box data management roadmap](https://github.com/wmo-im/wis2box-dm/wiki/Roadmap) (post 1.0)~
   - [ ] Data entry (from pipelines, not manual)
   - [ ] User interfaces (?)
   - [ ] QC
@@ -53,4 +55,4 @@ and critical workflows.
   - API (closed by default)
 - [ ] Monitoring
   - dashboard/landing page
-- [ ] Kubernetes implementation
+- ~[ ] Kubernetes implementation~
