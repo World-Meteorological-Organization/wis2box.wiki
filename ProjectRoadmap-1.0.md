@@ -52,4 +52,5 @@ and critical workflows.
   - UI (closed by default)
   - API (closed by default)
 - [ ] Monitoring
+  - dashboard/landing page
 - [ ] Kubernetes implementation
