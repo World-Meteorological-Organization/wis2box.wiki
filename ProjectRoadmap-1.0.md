@@ -12,8 +12,8 @@ and critical workflows.
     - [ ] WTH
     - [ ] WNM
     - [ ] WCMP2
-- Dataset driven configuration
-  - removal of data mappings in lieu of discovery metadata internal config
+[ ] Dataset driven configuration
+  [ ] removal of data mappings in lieu of discovery metadata internal config
 - [ ] User interfaces
   - [ ] Station metadata management (publication + climate) 
   - [ ] Discovery metadata management (in collaboration with Synoptic)
