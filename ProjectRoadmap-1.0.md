@@ -48,6 +48,8 @@ and critical workflows.
 - [ ] Data acquisition and processing (not a WIS2 node function, need to be available as an optional component and as an independent application)
   - [ ] Subscribing to and access/download WIS 2.0 data from Global Broker/Global Cache
   - [ ] data conversion and publication through API (GDAL support for BUFR)
-- [ ] Access control
+- [ ] Access control / security
+  - UI (closed by default)
+  - API (closed by default)
 - [ ] Monitoring
 - [ ] Kubernetes implementation
