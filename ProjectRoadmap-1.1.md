@@ -5,6 +5,7 @@ wis2box features for 1.1 release.
 # Critical path functionality
 
 - [ ] Climate data management (optional installation) [wis2box data management roadmap](https://github.com/wmo-im/wis2box-dm/wiki/Roadmap) (post 1.0)
+  - [ ] raw data storage
   - [ ] Data entry (from pipelines, not manual)
   - [ ] User interfaces (?)
   - [ ] QC
