@@ -17,7 +17,7 @@ and critical workflows.
 - [ ] User interfaces
   - [ ] Station metadata management (publication + climate) 
   - [ ] Discovery metadata management (in collaboration with Synoptic)
-  - [ ] Monitoring
+  - [ ] Monitoring dashboard
   - [ ] manual data entry (TBD re: workflow)
 - [ ] OGC APIs
   - [ ] data
@@ -42,5 +42,3 @@ and critical workflows.
 - [ ] Access control / security
   - UI (closed by default)
   - API (closed by default)
-- [ ] Monitoring
-  - dashboard/landing page
