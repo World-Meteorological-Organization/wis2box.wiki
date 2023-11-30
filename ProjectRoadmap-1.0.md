@@ -28,7 +28,6 @@ and critical workflows.
 - [ ] Variety of data pipelines
   - [ ] Generic passthrough (P1)
     - no API preparation
-  - [ ] NetCDF generic pipeline (via cf-checker) (P1)
   - [ ] OASIS CAP XML (P1)
   - [ ] Synop (synop to BUFR, CSV to BUFR, BUFR to BUFR) (+API) (+UI) (+manual data entry) (P1)
   - [ ] TEMP (LAND fixed and mobile, SHIP) (BUFR to BUFR) (+API) (P1)
