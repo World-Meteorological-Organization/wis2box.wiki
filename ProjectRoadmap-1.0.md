@@ -15,6 +15,7 @@ and critical workflows.
 - [ ] Dataset driven configuration
   - [ ] removal of data mappings in lieu of discovery metadata internal config
 - [ ] User interfaces
+  - [ ] landing page
   - [ ] Station metadata management (publication + climate) 
   - [ ] Discovery metadata management (in collaboration with Synoptic)
   - [ ] Monitoring dashboard
