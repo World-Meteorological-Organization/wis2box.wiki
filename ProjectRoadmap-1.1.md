@@ -14,6 +14,7 @@ wis2box features for 1.1 release.
   - [ ] DAYCLI (csv to BUFR, JSON to BUFR) (+API)
   - [ ] GRIB data in collaboration with (CMA)
   - [ ] ARGO in collaboration with OceanOps
+  - [ ] NetCDF generic pipeline (via cf-checker) (P1)
   - [ ] NetCDF Saildrone/gliders
   - [ ] NetCDF Operational Weather Radar
   - [ ] NetCDF/BUFR UAS (BUFR to BUFR, BUFR to NetCDF) in collaboration with ECMWF for NetCDF to BUFR converter
