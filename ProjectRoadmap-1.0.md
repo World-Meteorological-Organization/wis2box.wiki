@@ -23,6 +23,7 @@ and critical workflows.
   - [ ] data
   - [ ] metadata
   - [ ] notifications
+  - [ ] processing
 - [ ] Variety of data pipelines
   - [ ] Generic passthrough (P1)
     - no API preparation
