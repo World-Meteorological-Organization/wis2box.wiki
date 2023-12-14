@@ -14,6 +14,7 @@ Ensure upstream packages are tagged/release as required.
 | bufr2geojson  | x  | | |  https://github.com/wmo-im/bufr2geojson#releasing |
 | pymetdecoder | x | | | https://github.com/wmo-im/pymetdecoder
 | synop2bufr  | x  | | | https://github.com/wmo-im/synop2bufr#releasing |
+| pyoscar  | x  | | | https://github.com/wmo-cop/pyoscar#releasing |
 | pywis-pubsub  | x  | [PyPI](https://pypi.org/project/pywis-pubsub)| | https://github.com/wmo-im/pywis-pubsub#releasing |
 | wis2box-api |  x |  | ghcr.io| https://github.com/wmo-im/wis2box-api#releasing |
 | wis2box-ui |  x |  | ghcr.io|  https://github.com/wmo-im/wis2box-ui#releasing |
