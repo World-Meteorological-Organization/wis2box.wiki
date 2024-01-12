@@ -34,4 +34,9 @@ properties:
     _meta:
        type: object
        description: WMO tools `_meta` format
+required:
+    - channel
+    - data
+    - filename
+    - _meta
 ```
