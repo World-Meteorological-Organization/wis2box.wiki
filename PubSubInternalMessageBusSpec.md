@@ -10,6 +10,28 @@ To support wis2box event driven architecture (EDA), this document describes the 
 |---|---|
 | `wis2box/notifications` | WIS2 Notification Message (WNM) |
 | `wis2box/storage` | S3 notification JSON format (?) |
+| `wis2box/data_mappings/refresh` | None/empty|
 | `wis2box/dataset/publication` | WMO Core Metadata Profile 2 (WCMP2)|
 | `wis2box/dataset/unpublication/{id}` | None/empty|
-| `wis2box/data_mappings/refresh` | None/empty|
+| `wis2box/data/publication` | [custom payload](#data-publication)|
+
+## Custom payloads
+
+### Data publication
+
+```yaml
+type: object
+properties:
+    channel:
+        type: string
+        description: topic to publish data
+    data:
+       type: string
+       contentEncoding: base64
+    filename:
+       type: string
+       description: name of file
+    _meta:
+       type: object
+       description: WMO tools `_meta` format
+```
