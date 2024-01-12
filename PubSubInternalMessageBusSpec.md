@@ -27,14 +27,15 @@ properties:
         type: string
         description: topic to publish data
     data:
-       type: string
-       contentEncoding: base64
+        type: string
+        description: data payload
+        contentEncoding: base64
     filename:
-       type: string
-       description: name of file
+        type: string
+        description: name of file
     _meta:
-       type: object
-       description: WMO tools `_meta` format
+        type: object
+        description: WMO tools `_meta` format
 required:
     - channel
     - data
