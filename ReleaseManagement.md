@@ -146,7 +146,7 @@ EOF
 zip -r wis2box-setup-x.y.z.zip wis2box-x.y.z
 ```
 
-Keep the resulting `wis2box-setup-x.y.z.zip` for Step 6.
+Keep the resulting `wis2box-setup-x.y.z.zip` for Step 8.
 
 #### Step 7
 
