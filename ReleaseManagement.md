@@ -131,7 +131,6 @@ vi docker-compose.monitoring.yml  # change all containers to their tagged and bu
 # copy required docker configs and env file bootstrap
 cp docker-compose.monitoring.yml docker-compose.wis2box-ftp.yml docker-compose.data-subscriber.yml docker-compose.override.yml docker-compose.ssl.yml docker-compose.yml asset/wis2box-x.y.z
 cp -rp nginx prometheus loki grafana asset/wis2box-x.y.z
-cp -rp examples config-templates asset/wis2box-x.y.z
 cp wis2box-ctl.py wis2box-create-config.py asset/wis2box-x.y.z
 # discard local changes
 git checkout docker-compose.yml docker-compose.monitoring.yml
