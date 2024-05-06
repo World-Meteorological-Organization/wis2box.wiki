@@ -15,6 +15,7 @@ Ensure upstream packages are tagged/release as required.
 | pymetdecoder | x | | | https://github.com/wmo-im/pymetdecoder
 | synop2bufr  | x  | | | https://github.com/wmo-im/synop2bufr#releasing |
 | pyoscar  | x  | [PyPI](https://pypi.org/project/pyoscar)| | https://github.com/wmo-cop/pyoscar#releasing |
+| pywcmp  | x  | [PyPI](https://pypi.org/project/pywcmp)| | https://github.com/wmo-im/pywcmp#releasing |
 | pywis-pubsub  | x  | [PyPI](https://pypi.org/project/pywis-pubsub)| | https://github.com/wmo-im/pywis-pubsub#releasing |
 | pywis-topics  | x  | [PyPI](https://pypi.org/project/pywis-topics)| | https://github.com/wmo-im/pywis-topics#releasing |
 | wis2box-api |  x |  | ghcr.io| https://github.com/wmo-im/wis2box-api#releasing |
