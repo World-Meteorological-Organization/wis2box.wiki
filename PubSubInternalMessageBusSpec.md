@@ -15,6 +15,7 @@ To support wis2box event driven architecture (EDA), this document describes the 
 | `wis2box/dataset/unpublication/{metadata_id}` | None/empty|
 | `wis2box/data/publication` | [custom payload](#data-publication)|
 | `wis2box/data/unpublication/{data_id}` | None/empty|
+| `wis2box/cap/publication` | Common Alerting Protocol ([CAP](https://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html)) Message|
 
 ## Custom payloads
 
