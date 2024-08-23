@@ -24,6 +24,9 @@ To support wis2box event driven architecture (EDA), this document describes the 
 ```yaml
 type: object
 properties:
+    metadata_id:
+        type: string
+        description: metadata_id for the dataset
     channel:
         type: string
         description: topic to publish data
@@ -38,6 +41,7 @@ properties:
         type: object
         description: WMO tools `_meta` format
 required:
+    - metadata_id
     - channel
     - data
     - filename
