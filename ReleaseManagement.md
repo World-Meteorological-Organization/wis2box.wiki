@@ -85,6 +85,21 @@ docker tag $SHA ghcr.io/wmo-im/wis2box-management:x.y.z
 docker image push ghcr.io/wmo-im/wis2box-management:x.y.z
 ```
 
+##### `ghcr.io/wmo-im/wis2box-api`
+```bash
+git clone https://github.com/wmo-im/wis2box-api.git
+cd wis2box-api
+vi wis2box_api/__init__.py  # update __version__
+git commit -m 'update release version x.y.z'
+git push origin main
+git tag -a x.y.z -m 'tagging release version x.y.z'
+git push --tags
+docker build --no-cache -t wis2box-api:local .  # note SHA
+docker tag $SHA ghcr.io/wmo-im/wis2box-api:x.y.z
+docker image push ghcr.io/wmo-im/wis2box-api:x.y.z
+cd ..
+```
+
 ##### `ghcr.io/wmo-im/wis2box-auth`
 ```bash
 git clone https://github.com/wmo-im/wis2box-auth.git
