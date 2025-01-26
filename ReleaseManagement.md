@@ -132,6 +132,10 @@ cd ..
 
 -->
 
+#### Update wis2box-release
+
+Update https://github.com/wmo-im/wis2box-release/blob/main/docker-compose.images.yml to reflect the releases of the images that will comprise the wis2box release.
+
 #### Create release bundle
 
 Create release asset bundle (default configuration and docker-compose setup files)
