@@ -21,6 +21,7 @@ Ensure upstream packages are tagged/release as required.
 | wis2box-api |  x |  | ghcr.io| https://github.com/wmo-im/wis2box-api#releasing |
 | wis2box-ui |  x |  | ghcr.io|  https://github.com/wmo-im/wis2box-ui#releasing |
 | wis2box-webapp |  x |  | ghcr.io|  https://github.com/wmo-im/wis2box-webapp#releasing |
+| wis2box-auth |  x |  | ghcr.io|  https://github.com/wmo-im/wis2box-auth#releasing |
 * Remember the versions, which will be used later on in the release process
 
 ### Source Code
