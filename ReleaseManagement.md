@@ -26,15 +26,9 @@ Ensure upstream packages are tagged/release as required.
 
 ### Source Code
 
-#### Step 1
+Make sure the source passes GitHub Actions CI.
 
-Make sure the source builds and works locally, and the docs build with no errors
-
-#### Step 2
-
-Make sure the source passes GitHub Actions CI
-
-#### Step 3
+#### Create tag
 
 wis2box follows the [Semantic Versioning Specification (SemVer)](https://semver.org).
 
@@ -68,7 +62,7 @@ git checkout x.y
 git tag -a x.y.z -m 'tagging release x.y.z'
 git push --tags
 ```
-
+<!--
 #### Step 4
 
 Publish Docker packages
@@ -136,14 +130,16 @@ cd ..
 
 * Ensure all packages continue to be publicly available at https://github.com/orgs/wmo-im/packages)
 
-#### Step 6
+-->
+
+#### Create release bundle
 
 Create release asset bundle (default configuration and docker-compose setup files)
 
 ```bash
 mkdir -p asset/wis2box-x.y.z
-vi docker-compose.yml  # change all containers with to their tagged and built equivalent on GHCR
-vi docker-compose.monitoring.yml  # change all containers to their tagged and built equivalent on GHCR
+#vi docker-compose.yml  # change all containers with to their tagged and built equivalent on GHCR
+#vi docker-compose.monitoring.yml  # change all containers to their tagged and built equivalent on GHCR
 # copy required docker configs and env file bootstrap
 cp docker-compose.monitoring.yml docker-compose.wis2box-ftp.yml docker-compose.data-subscriber.yml docker-compose.override.yml docker-compose.ssl.yml docker-compose.yml asset/wis2box-x.y.z
 cp -rp nginx prometheus loki grafana asset/wis2box-x.y.z
@@ -163,13 +159,9 @@ EOF
 zip -r wis2box-setup-x.y.z.zip wis2box-x.y.z
 ```
 
-Keep the resulting `wis2box-setup-x.y.z.zip` for Step 8.
+Save the resulting `wis2box-setup-x.y.z.zip` locally.
 
-#### Step 7
-
-Update demo server: TBD
-
-### Step 8
+### Create GitHub Release
 
 Create a release on GitHub.
 
