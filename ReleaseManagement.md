@@ -135,6 +135,12 @@ cd ..
 
 Update https://github.com/wmo-im/wis2box-release/blob/main/docker-compose.images.yml to reflect the releases of the images that will comprise the wis2box release.
 
+```bash
+git commit -am 'update release version x.y.z'
+git push origin main
+git tag -a x.y.z -m 'tagging release version x.y.z'
+git push --tags
+
 #### Create release bundle
 
 Create release asset bundle (default configuration and docker-compose setup files)
