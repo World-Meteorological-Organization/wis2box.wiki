@@ -140,6 +140,7 @@ git commit -am 'update release version x.y.z'
 git push origin main
 git tag -a x.y.z -m 'tagging release version x.y.z'
 git push --tags
+```
 
 #### Create release bundle
 
