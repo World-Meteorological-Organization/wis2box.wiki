@@ -37,7 +37,6 @@ Create a release tag against main:
 ##### wis2box
 - update desired branch with `x.y.z` in
   - `wis2box-management/wis2box/__init__.py` (`__version__`)
-  - `VERSION.txt`
   - `docs/source/user/setup.rst`
 - commit the above updates:
 
