@@ -42,7 +42,7 @@ Create a release tag against main:
 
 ```bash
 # in branch main
-git commit -m 'update release version x.y.z' wis2box-management/wis2box/__init__.py docs/source/user/setup.rst VERSION.txt
+git commit -m 'update release version x.y.z' wis2box-management/wis2box/__init__.py docs/source/user/setup.rst
 git push origin main  # or branch if releasing from a branch
 ```
 
