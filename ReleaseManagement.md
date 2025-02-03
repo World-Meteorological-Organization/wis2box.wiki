@@ -148,6 +148,7 @@ Create release asset bundle (default configuration and docker-compose setup file
 
 ```bash
 mkdir -p asset/wis2box-x.y.z
+echo "x.y.z" > asset/VERSION.txt
 #vi docker-compose.yml  # change all containers with to their tagged and built equivalent on GHCR
 #vi docker-compose.monitoring.yml  # change all containers to their tagged and built equivalent on GHCR
 # copy required docker configs and env file bootstrap
