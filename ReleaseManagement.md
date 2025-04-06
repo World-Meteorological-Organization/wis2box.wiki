@@ -156,7 +156,7 @@ cp docker-compose.monitoring.yml docker-compose.wis2box-ftp.yml docker-compose.d
 cp -rp nginx prometheus loki grafana asset/wis2box-x.y.z
 cp wis2box-ctl.py wis2box-create-config.py asset/wis2box-x.y.z
 # discard local changes
-git checkout docker-compose.yml docker-compose.monitoring.yml
+#git checkout docker-compose.yml docker-compose.monitoring.yml
 cd asset
 # create README
 cat << EOF > wis2box-x.y.z/README.txt
