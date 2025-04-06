@@ -176,7 +176,7 @@ Save the resulting `wis2box-setup-x.y.z.zip` locally.
 
 Create a release on GitHub.
 
-- Go to https://github.com/wmo-im/wis2box/releases
+- Go to https://github.com/wmo-im/wis2box-release/releases
 - Click 'Draft a new release'
 - Under 'Tag Version' add the relevant release tag (x.y.z)
 - Release title should be `x.y.z`
