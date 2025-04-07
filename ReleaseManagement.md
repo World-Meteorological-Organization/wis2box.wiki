@@ -152,7 +152,7 @@ echo "x.y.z" > asset/VERSION.txt
 #vi docker-compose.yml  # change all containers with to their tagged and built equivalent on GHCR
 #vi docker-compose.monitoring.yml  # change all containers to their tagged and built equivalent on GHCR
 # copy required docker configs and env file bootstrap
-cp docker-compose.monitoring.yml docker-compose.wis2box-ftp.yml docker-compose.data-subscriber.yml docker-compose.override.yml docker-compose.ssl.yml docker-compose.yml asset/wis2box-x.y.z
+cp docker-compose.monitoring.yml docker-compose.data-subscriber.yml docker-compose.override.yml docker-compose.yml asset/wis2box-x.y.z
 cp -rp nginx prometheus loki grafana asset/wis2box-x.y.z
 cp wis2box-ctl.py wis2box-create-config.py asset/wis2box-x.y.z
 # discard local changes
