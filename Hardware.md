@@ -1,7 +1,5 @@
 ## Overview
 
-wis2box is implemented to work on cloud, on-premises infrastructure, and also works on local servers/laptop setups as needed.
+wis2box runs services using docker-compose, it can be run on cloud and on-premises infrastructure. The wis2box-stack includes a web-server and MQTT broker and will not work on a host where the HTTP and/or MQTT ports are already in use.
 
-Below are hardware profiles for wis2box deployment:
-
-https://www.digitec.ch/en/shoplist/show/b5965611056c4bbd0c5a9e50dfb0fa80
+For more information see: https://docs.wis2box.wis.wmo.int/en/latest/user/getting-started.html
