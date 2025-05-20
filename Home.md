@@ -22,7 +22,7 @@
 ## Hardware profiles
 * [Hardware](Hardware)
 ## Live deployments
-- TBD
+- https://demo.wis2box.wis.wmo.int
 
 ## Links
 
