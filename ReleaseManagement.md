@@ -169,8 +169,17 @@ EOF
 # create zipfile for upload to release.
 zip -r wis2box-setup-x.y.z.zip wis2box-x.y.z
 ```
-
 Save the resulting `wis2box-setup-x.y.z.zip` locally.
+
+### Test the local zip-file
+
+**Before proceeding with the next step make sure to test the new release archive**
+
+Checklist for testing:
+- Check new install using release-archive by following instructions in user-guide
+- Create a data-notification using the new release and check x.y.z correctly reported in `"generated_by": "wis2box x.y.z"`
+- Install previous release, create dataset, then check update is working using "python3 wis2box-ctl.py update --restart"
+- Note any additional commands required to update wis2box from wis2box-release for the migration instructions
 
 ### Create GitHub Release
 
