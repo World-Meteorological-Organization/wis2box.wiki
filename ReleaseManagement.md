@@ -203,6 +203,7 @@ Create a release on GitHub.
 
 - Update default version in documentation/Read the Docs
   - Update https://readthedocs.org/dashboard/wis2box/advanced/ so that "Default version" points to the the release
+    - **only do this once the release has been fully validated**
   - Click "Save"
 
 #### Step 10
