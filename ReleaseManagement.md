@@ -149,14 +149,10 @@ Create release asset bundle (default configuration and docker-compose setup file
 ```bash
 mkdir -p asset/wis2box-x.y.z
 echo "x.y.z" > asset/VERSION.txt
-#vi docker-compose.yml  # change all containers with to their tagged and built equivalent on GHCR
-#vi docker-compose.monitoring.yml  # change all containers to their tagged and built equivalent on GHCR
 # copy required docker configs and env file bootstrap
 cp docker-compose.monitoring.yml docker-compose.data-subscriber.yml docker-compose.override.yml docker-compose.ssl.yml docker-compose.yml asset/wis2box-x.y.z
 cp -rp nginx prometheus loki grafana asset/wis2box-x.y.z
 cp wis2box-ctl.py wis2box-create-config.py asset/wis2box-x.y.z
-# discard local changes
-#git checkout docker-compose.yml docker-compose.monitoring.yml
 cd asset
 # create README
 cat << EOF > wis2box-x.y.z/README.txt
@@ -171,13 +167,13 @@ zip -r wis2box-setup-x.y.z.zip wis2box-x.y.z
 ```
 Save the resulting `wis2box-setup-x.y.z.zip` locally.
 
-### Test the local zip-file
+### Test the local zipfile
 
 **Before proceeding with the next step make sure to test the new release archive**
 
 Checklist for testing:
-- Check new install using release-archive by following instructions in user-guide
-- Create a data-notification using the new release and check x.y.z correctly reported in `"generated_by": "wis2box x.y.z"`
+- Check new install using release archive by following instructions in the User guide
+- Create a data notification using the new release and check x.y.z correctly reported in `"generated_by": "wis2box x.y.z"`
 - Install previous release, create dataset, then check update is working using "python3 wis2box-ctl.py update --restart"
 - Note any additional commands required to update wis2box from wis2box-release for the migration instructions
 
