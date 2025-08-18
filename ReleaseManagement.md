@@ -190,6 +190,9 @@ Create a release on GitHub.
     - `URL` should be a link to the announcement made on wis2box Discussions
   - patch/bugfix releases:  `wis2box x.y.z has been released.  This release is a maintenance/bugfix release.`
 - upload `wis2box-setup-x.y.z.zip` (from Step 6) as part of the release announcement
+- Click "Set as a pre-release"
+- Click "Publish release" (not "Save draft")
+- (Validate the release)
 - Ensure 'Create a discussion for this release' is checked to also publish to GitHub Discussions
 - Click 'Publish release'
 - Go to https://github.com/wmo-im/wis2box/discussions
