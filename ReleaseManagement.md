@@ -148,14 +148,14 @@ Create release asset bundle (default configuration and docker-compose setup file
 
 ```bash
 mkdir -p asset/wis2box-x.y.z
-echo "x.y" > asset/wis2box-x.y.z/VERSION.txt
+echo "x.y" > asset/wis2box/VERSION.txt
 # copy required docker configs and env file bootstrap
-cp docker-compose.monitoring.yml docker-compose.data-subscriber.yml docker-compose.override.yml docker-compose.ssl.yml docker-compose.yml asset/wis2box-x.y.z
-cp -rp nginx prometheus loki grafana asset/wis2box-x.y.z
-cp wis2box-ctl.py wis2box-create-config.py asset/wis2box-x.y.z
+cp docker-compose.monitoring.yml docker-compose.data-subscriber.yml docker-compose.override.yml docker-compose.ssl.yml docker-compose.yml asset/wis2box
+cp -rp nginx prometheus loki grafana asset/wis2box
+cp wis2box-ctl.py wis2box-create-config.py asset/wis2box
 cd asset
 # create README
-cat << EOF > wis2box-x.y.z/README.txt
+cat << EOF > wis2box/README.txt
 wis2box setup
 =============
 
@@ -163,7 +163,7 @@ Please see https://docs.wis2box.wis.wmo.int/en/x.y.z/user/setup.html for setting
 EOF
 
 # create zipfile for upload to release.
-zip -r wis2box-setup-x.y.z.zip wis2box-x.y.z
+zip -r wis2box-setup-x.y.z.zip wis2box
 ```
 Save the resulting `wis2box-setup-x.y.z.zip` locally.
 
