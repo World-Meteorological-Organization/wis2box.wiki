@@ -189,7 +189,9 @@ Create a release on GitHub.
   - major or minor releases: `wis2box x.y.z has been released. See the [release announcement](URL) for more information.`
     - `URL` should be a link to the announcement made on wis2box Discussions
   - patch/bugfix releases:  `wis2box x.y.z has been released.  This release is a maintenance/bugfix release.`
-- upload `wis2box-setup-x.y.z.zip` (from Step 6) as part of the release announcement
+- upload the following files as part of the release announcement
+  - `wis2box-setup-x.y.z.zip` (from Step 6)
+  - `docker-compose.images.yml` from https://github.com/World-Meteorological-Organization/wis2box-release/blob/x.y.z/docker-compose.images.yml
 - Click "Set as a pre-release"
 - Click "Publish release" (not "Save draft")
 - (Validate the release)
