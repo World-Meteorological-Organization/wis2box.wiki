@@ -37,5 +37,13 @@ Verify that the WIS2Dev GDC has cached all datasets using the training materials
 
 Finally after 4 days check the settings WIS2BOX_STORAGE_DATA_RETENTION_DAYS=3 and WIS2BOX_STORAGE_API_RETENTION_DAYS=2 were applied correctly.
 
+## post test steps
+
+After all tests have successfully completed the following "clean-up" steps should be performed:
+
+1. Unpublish all datasets from the wis2box test node and ensure they are removed from the WIS2Dev GDC
+2. Disconnect the wis2box test node from the WIS2Dev GB
+3. Delete the instance used by the wis2box test node from the EWC
+
 
 
