@@ -4,7 +4,7 @@ After a new release has been cut (e.g. a wis2box-release.zip archive created) an
 
 ## wis2box-release test setup 
 
-1. Spin up a new instance with user "wis2box_test" on the EWC using the command `prepare-new-training-instance.sh wis2box_user` available at the EWC-jumphost
+1. Spin up a new instance with user "wis2box_test" on the EWC using the command `./prepare-new-training-instance.sh wis2box_user` available at the EWC-jumphost
 2. Connect the new instance to the WIS2Dev infrastructure using centre-id=int-wis2box-test
 3. Using the new EWC-instance, follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/initializing-wis2box/ to setup the new instance using the new wis2box-release.zip archive
 4. Edit the wis2box.env and set WIS2BOX_STORAGE_DATA_RETENTION_DAYS=3 and WIS2BOX_STORAGE_API_RETENTION_DAYS=2
@@ -16,7 +16,7 @@ After a new release has been cut (e.g. a wis2box-release.zip archive created) an
 10. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/adding-gts-headers-to-wis2-notifications/
 11. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/datasets-with-access-control/
 12. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/downloading-data-from-wis2/
-13. Finally upload this script in the home-directory and activate the script in the crontab with `*/60 * * * * /usr/bin/python3 /home/wis2box_user/scripts/upload_data.py urn:wmo:md:int-wis2box-test:synop-dataset >> /home/wis2box_test/cronjob.log 2>&1`
+13. Finally copy the script "ingest_fake_data.py" to the test node and activate the script in the crontab with `*/60 * * * * /usr/bin/python3 /home/wis2box_test/ingest_fake_data.py urn:wmo:md:int-wis2box-test:synop-dataset >> /home/wis2box_test/cronjob.log 2>&1`
 
 ## wis2box-release verification
 
