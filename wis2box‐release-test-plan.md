@@ -1,6 +1,6 @@
 # Introduction
 
-After a new release has been cut (e.g. a wis2box-release.zip archive created) and before the release is announced officially the wis2box-release test plan is followed to ensure any issues not detected by the GitHub-actions are caught.
+After a new release has been cut (e.g. a wis2box-release.zip archive created) and before the release is announced officially, the wis2box-release test plan is followed to ensure any issues not detected by the GitHub-actions are caught.
 
 ## wis2box-release test setup 
 
