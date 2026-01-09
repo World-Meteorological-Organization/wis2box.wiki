@@ -9,7 +9,7 @@ After a new release has been cut (e.g. a wis2box-release.zip archive created) an
 3. Using the new EWC-instance, follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/initializing-wis2box/ to setup the new instance using the new wis2box-release.zip archive
 4. Edit the wis2box.env and set WIS2BOX_STORAGE_DATA_RETENTION_DAYS=3 and WIS2BOX_STORAGE_API_RETENTION_DAYS=2
 5. Add datasets as per the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/configuring-wis2box-datasets/ using *centre-id=int-wis2box-new-release-test*
-6. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/configuring-station-metadata/ and also add add stations '0-1234-5-TEST1' and '0-1234-6-TEST2' using random coordinates
+6. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/configuring-station-metadata/ and also add add stations '0-1234-5-TEST1' and '0-1234-5-TEST2' using random coordinates
 7. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/ingesting-data-for-publication/
 8. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/data-conversion-tools/
 9. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/csv2bufr-templates/
