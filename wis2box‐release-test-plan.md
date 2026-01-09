@@ -17,7 +17,6 @@ After a new release has been cut (e.g. a wis2box-release.zip archive created) an
 11. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/datasets-with-access-control/
 12. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/downloading-data-from-wis2/
 13. Finally copy the script "ingest_fake_data.py" to the test node and activate the script in the crontab with `*/60 * * * * /usr/bin/python3 /home/wis2box_test/ingest_fake_data.py urn:wmo:md:int-wis2box-test:synop-dataset >> /home/wis2box_test/cronjob.log 2>&1`
-14. Connect the test WIS Node to the WIS2Dev environment and verify it passes the [WIS2 Node Assessment Scenario](https://wmoomm.sharepoint.com/:w:/s/INFCOMWorkspace/IQB5B_X6Gik5RZNpWmcuXybaAbJvSJlVd2g4O5i5ZiWTaXw?e=j376cG&xsdata=MDV8MDJ8bWxpbXBlckB3bW8uaW50fDhjZTM1MzZjNjAwOTQ5MzA0YzQ2MDhkZTRmNWZlNWMyfGVhYTZiZTU0NDY4NzQwYzQ5ODI3YzA0NGJkOGU4ZDNjfDB8MHw2MzkwMzU0NzA0NzE0NzEzNDZ8VW5rbm93bnxUV0ZwYkdac2IzZDhleUpGYlhCMGVVMWhjR2tpT25SeWRXVXNJbFlpT2lJd0xqQXVNREF3TUNJc0lsQWlPaUpYYVc0ek1pSXNJa0ZPSWpvaVRXRnBiQ0lzSWxkVUlqb3lmUT09fDB8fHw%3d&sdata=VFl2UW9XT1cyN1NqazdLTFBNaUMwV1UwckxGbDJYTElqWG85aERTZUxzTT0%3d)
 
 ## wis2box-release verification
 
@@ -36,7 +35,9 @@ Verify that the WIS2Dev GDC has cached all datasets using the training materials
 * https://gdc.wis2dev.io/collections/wis2-discovery-metadata/items/urn:wmo:md:int-wis2box-test:forecast-dataset
 * https://gdc.wis2dev.io/collections/wis2-discovery-metadata/items/urn:wmo:md:int-wis2box-test:aviation-metar
 
-Finally after 4 days check the settings WIS2BOX_STORAGE_DATA_RETENTION_DAYS=3 and WIS2BOX_STORAGE_API_RETENTION_DAYS=2 were applied correctly.
+After 4 days check the settings WIS2BOX_STORAGE_DATA_RETENTION_DAYS=3 and WIS2BOX_STORAGE_API_RETENTION_DAYS=2 were applied correctly.
+
+Finally test the wis2box can be reconfigured to use SSL using lets encrypt
 
 ## post test steps
 
