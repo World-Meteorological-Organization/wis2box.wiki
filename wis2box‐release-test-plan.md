@@ -16,7 +16,7 @@ After a new release has been cut (e.g. a wis2box-release.zip archive created) an
 10. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/adding-gts-headers-to-wis2-notifications/
 11. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/datasets-with-access-control/
 12. Follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/downloading-data-from-wis2/
-13. Finally copy the script "ingest_fake_data.py" to the test node and activate the script in the crontab with `*/60 * * * * /usr/bin/python3 /home/wis2box_release_test/ingest_fake_data.py urn:wmo:md:int-wis2box-test:synop-dataset >> /home/wis2box_test/cronjob.log 2>&1`
+13. Finally copy the script "ingest_fake_data.py" to the test node and activate the script in the crontab with `*/60 * * * * /usr/bin/python3 /home/wis2box_release_test/ingest_fake_data.py urn:wmo:md:int-wis2box-test:synop-dataset >> /home/wis2box_test/cronjob.log 2>&1` . Make sure to set the STORAGE_PASSWORD in the script. Test the script locally and confirm the data is not ingested due to distance warning, set WIS2BOX_OBSERVATION_DISTANCE_THRESHOLD restart and check data is now ingested.
 
 ## wis2box-release verification
 
