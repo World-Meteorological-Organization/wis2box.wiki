@@ -4,7 +4,7 @@ After a new release has been cut (e.g. a wis2box-release.zip archive created) an
 
 ## wis2box-release test setup 
 
-1. Spin up a new instance with user "wis2box_release_test" on the EWC using the command `./prepare-new-training-instance.sh wis2box_release_test` available at the EWC-jumphost
+1. Spin up a new instance with user "wis2box_release_test" on the EWC using the command `./prepare-new-wis2box-instance.sh wis2box_release_test` available at the EWC-jumphost
 2. Connect the new instance to the WIS2Dev infrastructure using *centre-id=int-wis2box-new-release-test*
 3. Using the new EWC-instance, follow the instructions at https://training.wis2box.wis.wmo.int/practical-sessions/initializing-wis2box/ to setup the new instance using the new wis2box-release.zip archive
 4. Edit the wis2box.env and set WIS2BOX_STORAGE_DATA_RETENTION_DAYS=3 and WIS2BOX_STORAGE_API_RETENTION_DAYS=2
